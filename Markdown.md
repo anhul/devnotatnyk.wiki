@@ -5,7 +5,6 @@
 
 ## Links
 ### External links
-Code:
 ```
 [Description](http://google.com.ua)
 ```
@@ -16,7 +15,6 @@ Result:
 ### Links inside document
 Just one `#` for all heading sizes, no space between `#` and anchor name, anchor tag names must be lowercase, and delimited by dashes if multi-word.
 
-Code:
 ```
   - [Integers](#integers)
   - [Float numbers](#float-numbers)
@@ -33,7 +31,6 @@ Result:
 ##### Float numbers
 
 ### Blockquote
-Code:
 ```
 > Note! This is some text.
 ```
