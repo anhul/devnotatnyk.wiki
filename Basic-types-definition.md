@@ -1,40 +1,21 @@
-- [Basic types definition](#Basic-types-definition)
-  - [Integers](#Integers)
-  - [Floats](#Floats)
-  - [Complex](#Complex)
-  - [Strings](#Strings)
-  - [Lists](#Lists)
-  - [Tuples](#Tuples)
-  - [Dictionaries](#Dictionaries)
-  - [Sets](#Sets)
+- [Basic types definition](#basic-types-definition)
+  - [Integers](#integers)
+  - [Floats](#floats)
+  - [Complex](#complex)
+  - [Strings](#strings)
+  - [Lists](#lists)
+  - [Tuples](#tuples)
+  - [Dictionaries](#dictionaries)
+  - [Sets](#sets)
 
 
 ## Basic types definition
 
 ### Integers
 ### Floats
-jkj
-
-
-
-
-
-
-
 ### Complex
 ### Strings
 ### Lists
-jhfjh
-
-
-
-
-
-
-
-
-
-
 ### Tuples
 ### Dictionaries
 ### Sets
