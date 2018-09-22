@@ -1,7 +1,7 @@
 Welcome to the devnotatnyk wiki!
 
-[Git essentials]
+[Git essentials](https://github.com/anhul/devnotatnyk/wiki/Git-essentials)
 
-[Python]
+[Python](https://github.com/anhul/devnotatnyk/wiki/Python)
 
-[Shell]
+[Shell](https://github.com/anhul/devnotatnyk/wiki/Shell)
