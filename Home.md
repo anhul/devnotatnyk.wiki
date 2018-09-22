@@ -5,3 +5,5 @@ Welcome to the devnotatnyk wiki!
 [Python](https://github.com/anhul/devnotatnyk/wiki/Python)
 
 [Shell](https://github.com/anhul/devnotatnyk/wiki/Shell)
+
+[Markdown](https://github.com/anhul/devnotatnyk/wiki/Markdown)
