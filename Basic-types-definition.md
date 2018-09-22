@@ -15,6 +15,13 @@
 ### Floats
 ### Complex
 ### Strings
+Reversing the string using slice notation
+```python
+>>> s = "abcd" 
+>>> s[::-1]
+'dcba'
+```
+
 ### Lists
 ### Tuples
 ### Dictionaries
