@@ -1,9 +1,9 @@
-Welcome to the devnotatnyk wiki!
+# Welcome to the devnotatnyk wiki!
 
-[Git essentials](https://github.com/anhul/devnotatnyk/wiki/Git-essentials)
+* [Git essentials](https://github.com/anhul/devnotatnyk/wiki/Git-essentials)
 
-[Python](https://github.com/anhul/devnotatnyk/wiki/Python)
+* [Python](https://github.com/anhul/devnotatnyk/wiki/Python)
 
-[Shell](https://github.com/anhul/devnotatnyk/wiki/Shell)
+* [Shell](https://github.com/anhul/devnotatnyk/wiki/Shell)
 
-[Markdown](https://github.com/anhul/devnotatnyk/wiki/Markdown)
+* [Markdown](https://github.com/anhul/devnotatnyk/wiki/Markdown)
