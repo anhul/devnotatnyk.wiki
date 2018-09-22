@@ -1,0 +1,5 @@
+* [Home](https://github.com/anhul/devnotatnyk/wiki/Home)
+  * [Git essentials](https://github.com/anhul/devnotatnyk/wiki/Git-essentials)
+  * [Python](https://github.com/anhul/devnotatnyk/wiki/Python)
+  * [Shell](https://github.com/anhul/devnotatnyk/wiki/Shell)
+  * [Markdown](https://github.com/anhul/devnotatnyk/wiki/Markdown)
