@@ -1,14 +1,33 @@
-- Links
-  - External links
-  - Links inside document
+- [Links](#links)
+  - [External links](#external-links)
+  - [Links inside document](#links-inside-document)
 
 
 ## Links
 ### External links
+Code
 ```
 [Description](http://google.com.ua)
 ```
-[Description](http://google.com.ua)
-### Links inside document
+Result
 
+[Description](http://google.com.ua)
+
+### Links inside document
+Just one `#` for all heading sizes, no space between `#` and anchor name, anchor tag names must be lowercase, and delimited by dashes if multi-word.
+
+Code
 ```
+  - [Integers](#integers)
+  - [Float numbers](#float-numbers)
+
+#### Integers
+#### Float numbers
+```
+Result
+
+ - [Integers](#integers)
+ - [Float numbers](#float-numbers)
+
+#### Integers
+#### Float numbers
