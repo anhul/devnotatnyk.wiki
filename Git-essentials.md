@@ -46,3 +46,7 @@ Initialize git in the folder. All subfolders and files will be under source cont
 ```
 git init
 ```
+The other way is to clone the existing git project.
+```
+git clone https://github.com/anhul/devnotatnyk.wiki.git
+```
