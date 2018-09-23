@@ -42,7 +42,7 @@ git config user.name
 ```
 ## Git project creation
 Create a new folder where the project will be located.
-Initialize git in the folder. All subfolders and files will be under source control now. '.git' folder will be generated.
+Initialize git in the folder. All subfolders and files will be under source control now. `.git ` folder will be generated.
 ```
 git init
 ```
