@@ -35,6 +35,7 @@ Check general git configurations.
 git config --list
 ```
 Set username and email, check changes.
+This is important because every Git commit uses this information, and it’s immutably baked into the commits you start creating.
 ```
 git config --global user.name "User Name"
 git config --global user.email "username@email.com"
