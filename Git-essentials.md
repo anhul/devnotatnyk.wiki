@@ -1,6 +1,6 @@
 ## Contents
 - [Git installation and update](#git-installation-and-update)
-- [Git first setup]()
+- [Git configuration](#git-configuration)
 - Git basic command set
 
 ## Git installation and update
@@ -26,4 +26,16 @@ sudo apt-get install git -y
 Check the new version of Git.
 ```
 git --version
+```
+## Git configuration
+
+Check general git configurations.
+```
+git config --list
+```
+Set username and email, check changes.
+```
+git config --global user.name "User Name"
+git config --global user.email "username@email.com"
+git config user.name
 ```
