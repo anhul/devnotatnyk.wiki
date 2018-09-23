@@ -1,6 +1,7 @@
 ## Contents
 - [Git installation and update](#git-installation-and-update)
 - [Git configuration](#git-configuration)
+- [Git project creation](#git-project-creation)
 - Git basic command set
 
 ## Git installation and update
@@ -38,4 +39,10 @@ Set username and email, check changes.
 git config --global user.name "User Name"
 git config --global user.email "username@email.com"
 git config user.name
+```
+## Git project creation
+Create a new folder where the project will be located.
+Initialize git in the folder. All subfolders and files will be under source control now. '.git' folder will be generated.
+```
+git init
 ```
