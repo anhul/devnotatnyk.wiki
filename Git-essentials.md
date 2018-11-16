@@ -2,7 +2,7 @@
 - [Git installation and update](#git-installation-and-update)
 - [Git configuration](#git-configuration)
 - [Git project creation](#git-project-creation)
-- Git basic command set
+- [Git basics](#git-basics)
 - [References](#references)
 
 ## Git installation and update
@@ -52,6 +52,7 @@ The other way is to clone the existing git project.
 ```
 git clone https://github.com/anhul/devnotatnyk.wiki.git
 ```
+#Git Basics
 
 ## References
 1. [Pro Git](https://git-scm.com/book/en/v2)
