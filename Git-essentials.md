@@ -52,7 +52,7 @@ The other way is to clone the existing git project.
 ```
 git clone https://github.com/anhul/devnotatnyk.wiki.git
 ```
-##Git basics
+## Git basics
 
 ## References
 1. [Pro Git](https://git-scm.com/book/en/v2)
