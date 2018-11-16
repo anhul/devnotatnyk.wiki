@@ -62,7 +62,7 @@ git add <file>
 ```
 Stage changes in the modified file. Used also to begin tracking the file which is not tracked yet.
 ```
-git git checkout -- <file>
+git checkout -- <file>
 ```
 Removes changes in a file which is in the working tree.
 ```
@@ -73,6 +73,20 @@ Shows changes between what is in the working tree and the staging area.
 git diff --staged
 ```
 Shows changes between what is in the staging area and in the last commit.
+```
+git commit
+```
+Commits changes in the staging area. The changes in the working tree are not affected.
+Opens an editor configured for Git in order to write commit message.  
+```
+git commit -m "<commit_message>"
+```
+Commits changes in the staging area, the commit message must be specified.
+ 
+```
+git commit -a -m "<commit_message>"
+```
+Commits changes in the working tree by skipping the staging area. Untracked files are not affected.
 
 ## References
 1. [Pro Git](https://git-scm.com/book/en/v2)
