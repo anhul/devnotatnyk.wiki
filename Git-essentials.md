@@ -53,6 +53,26 @@ The other way is to clone the existing git project.
 git clone https://github.com/anhul/devnotatnyk.wiki.git
 ```
 ## Git basics
+```
+git status
+```
+Shows state of files, the branch you are on.
+```
+git add <file>
+```
+Stage changes in the modified file. Used also to begin tracking the file which is not tracked yet.
+```
+git git checkout -- <file>
+```
+Removes changes in a file which is in the working tree.
+```
+git diff
+```
+Shows changes between what is in the working tree and the staging area.
+```
+git diff --staged
+```
+Shows changes between what is in the staging area and in the last commit.
 
 ## References
 1. [Pro Git](https://git-scm.com/book/en/v2)
