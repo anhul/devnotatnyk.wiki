@@ -42,6 +42,10 @@ git config --global user.name "User Name"
 git config --global user.email "username@email.com"
 git config user.name
 ```
+Set the editor for typing the commit message. 
+```
+git config --global core.editor <editor>
+```
 ## Git project creation
 Create a new folder where the project will be located.
 Initialize git in the folder. All subfolders and files will be under source control now. `.git ` folder will be generated.
