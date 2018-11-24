@@ -111,6 +111,10 @@ Lists the <n> last commits.
 git log -p
 ```
 Lists the commits and shows the difference (the patch output) introduced in each commit.
+```
+git mv <file_from> <file_to>
+```
+Renames the file and stages it.
 
 ## References
 1. [Pro Git](https://git-scm.com/book/en/v2)
