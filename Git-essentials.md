@@ -151,6 +151,10 @@ Pushes any commits you’ve done back up to the remote server. This command work
 git remote show <remote>
 ```
 Lists the URL for the remote repository as well as the tracking branch information.
+```
+git remote rename <remote_old> <remote_new>
+```
+Changes a remote’s shortname.
 
 ## References
 1. [Pro Git](https://git-scm.com/book/en/v2)
