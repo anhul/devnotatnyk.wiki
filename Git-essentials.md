@@ -100,6 +100,10 @@ git rm --cached <file>
 ```
 Removes the file from the staging area but keeps it in the working tree.
 ```
+git mv <file_from> <file_to>
+```
+Renames the file and stages it.
+```
 git log
 ```
 Lists the commits made in the repository in reverse chronological order — that is, the most recent commits show up first.
@@ -111,10 +115,7 @@ Lists the <n> last commits.
 git log -p
 ```
 Lists the commits and shows the difference (the patch output) introduced in each commit.
-```
-git mv <file_from> <file_to>
-```
-Renames the file and stages it.
+
 
 ## References
 1. [Pro Git](https://git-scm.com/book/en/v2)
