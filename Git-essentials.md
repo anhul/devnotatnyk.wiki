@@ -135,5 +135,18 @@ Lists the shortnames and URLs of the remotes.
 git remote add <shortname> <URL>
 ```
 Adds remote explicitly. If you clone a repository, the command automatically adds that remote repository under the name  `origin`.
+```
+git fetch [<remote>]
+```
+Fetches any new work that has been pushed to the remote since you cloned (or last fetched from) it. It’s important to note that the git fetch command only downloads the data to your local repository — it doesn’t automatically merge it with any of your work or modify what you’re currently working on.
+```
+git pull [<remote>]
+```
+Fetches data from the remote you originally cloned from and automatically tries to merge it into the code you’re currently working on.
+```
+git push [<remote> <branch>]
+```
+Pushes any commits you’ve done back up to the remote server. This command works only if nobody has pushed in the meantime. If you and someone else clone at the same time and they push upstream and then you push upstream, your push will rightly be rejected. 
+
 ## References
 1. [Pro Git](https://git-scm.com/book/en/v2)
