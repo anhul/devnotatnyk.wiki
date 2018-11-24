@@ -3,6 +3,7 @@
 - [Git configuration](#git-configuration)
 - [Git project creation](#git-project-creation)
 - [Git basics](#git-basics)
+  - [Making changes in repository](#making-changes-in-repository)
 - [References](#references)
 
 ## Git installation and update
