@@ -3,7 +3,7 @@
 - [Git configuration](#git-configuration)
 - [Git project creation](#git-project-creation)
 - [Git basics](#git-basics)
-  - [Making changes in repository](#making-changes-in-repository)
+  - [Recording changes to repository](#recording-changes-to-repository)
 - [References](#references)
 
 ## Git installation and update
@@ -58,7 +58,7 @@ The other way is to clone the existing git project.
 git clone https://github.com/anhul/devnotatnyk.wiki.git
 ```
 ## Git basics
-### Making changes in repository
+### Recording changes to repository
 ```
 git status
 ```
@@ -101,6 +101,7 @@ Removes the file from the staging area but keeps it in the working tree.
 git mv <file_from> <file_to>
 ```
 Renames the file and stages it.
+### Viewing the commit history
 ```
 git log
 ```
@@ -113,6 +114,7 @@ Lists the <n> last commits.
 git log -p
 ```
 Lists the commits and shows the difference (the patch output) introduced in each commit.
+### Undoing things
 ```
 git commit --amend
 ```
@@ -125,6 +127,7 @@ Unstages the staged file.
 git checkout -- <file>
 ```
 Removes changes in a file which is in the working tree.
+### Working with remotes
 ```
 git remote
 ```
