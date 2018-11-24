@@ -134,6 +134,6 @@ Lists the shortnames and URLs of the remotes.
 ```
 git remote add <shortname> <URL>
 ```
-Adds remote explicitly. `git clone` command implicitly adds the `origin` remote for you.
+Adds remote explicitly. If you clone a repository, the command automatically adds that remote repository under the name  `origin`.
 ## References
 1. [Pro Git](https://git-scm.com/book/en/v2)
