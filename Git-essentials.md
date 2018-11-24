@@ -4,6 +4,9 @@
 - [Git project creation](#git-project-creation)
 - [Git basics](#git-basics)
   - [Recording changes to repository](#recording-changes-to-repository)
+  - [Viewing the commit history](#viewing-the-commit-history)
+  - [Undoing things](#undoing-things)
+  - [Working with remotes](#working-with-remotes)
 - [References](#references)
 
 ## Git installation and update
