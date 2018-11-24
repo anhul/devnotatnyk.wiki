@@ -131,5 +131,9 @@ Lists the shortnames of each remote (remote repository)
 git remote -v
 ```
 Lists the shortnames and URLs of the remotes.
+```
+git remote add <shortname> <URL>
+```
+Adds remote explicitly. git clone command implicitly adds the origin remote for you
 ## References
 1. [Pro Git](https://git-scm.com/book/en/v2)
