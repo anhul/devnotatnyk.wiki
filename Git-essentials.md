@@ -91,6 +91,14 @@ Commits changes in the staging area, the commit message must be specified.
 git commit -a -m "<commit_message>"
 ```
 Commits changes in the working tree by skipping the staging area. Untracked files are not affected.
+```
+git rm <file>
+```
+Removes a file from Git. Removes it from your staging area and also removes the file from your working directory so you don’t see it as an untracked file the next time.
+```
+git rm --cached <file>
+```
+Removes file from your staging area but keeps it in your working tree.
 
 ## References
 1. [Pro Git](https://git-scm.com/book/en/v2)
