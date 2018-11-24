@@ -115,7 +115,10 @@ Lists the <n> last commits.
 git log -p
 ```
 Lists the commits and shows the difference (the patch output) introduced in each commit.
-
+```
+git commit --amend
+```
+Replaces the last commit entirely with a new, improved commit that pushes the old commit out of the way and puts the new commit in its place. Effectively, it’s as if the previous commit never happened, and it won’t show up in your repository history.
 
 ## References
 1. [Pro Git](https://git-scm.com/book/en/v2)
