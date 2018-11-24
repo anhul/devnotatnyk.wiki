@@ -57,6 +57,7 @@ The other way is to clone the existing git project.
 git clone https://github.com/anhul/devnotatnyk.wiki.git
 ```
 ## Git basics
+### Making changes in repository
 ```
 git status
 ```
