@@ -147,6 +147,10 @@ Fetches data from the remote you originally cloned from and automatically tries 
 git push [<remote> <branch>]
 ```
 Pushes any commits you’ve done back up to the remote server. This command works only if nobody has pushed in the meantime. If you and someone else clone at the same time and they push upstream and then you push upstream, your push will rightly be rejected. 
+```
+git remote show <remote>
+```
+Lists the URL for the remote repository as well as the tracking branch information.
 
 ## References
 1. [Pro Git](https://git-scm.com/book/en/v2)
