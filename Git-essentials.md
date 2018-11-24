@@ -123,5 +123,13 @@ Unstages the staged file.
 git checkout -- <file>
 ```
 Removes changes in a file which is in the working tree.
+```
+git remote
+```
+Lists the shortnames of each remote (remote repository)
+```
+git remote -v
+```
+Lists the shortnames and URLs of the remotes.
 ## References
 1. [Pro Git](https://git-scm.com/book/en/v2)
