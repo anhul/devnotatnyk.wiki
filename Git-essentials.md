@@ -94,11 +94,11 @@ Commits changes in the working tree by skipping the staging area. Untracked file
 ```
 git rm <file>
 ```
-Removes a file from Git. Removes it from your staging area and also removes the file from your working directory so you don’t see it as an untracked file the next time.
+Removes the file from Git. Removes it from the staging area and also removes the file from the working directory so you don’t see it as an untracked file the next time.
 ```
 git rm --cached <file>
 ```
-Removes file from your staging area but keeps it in your working tree.
+Removes the file from the staging area but keeps it in the working tree.
 
 ## References
 1. [Pro Git](https://git-scm.com/book/en/v2)
