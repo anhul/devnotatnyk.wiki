@@ -66,10 +66,6 @@ git add <file>
 ```
 Stage changes in the modified file. Used also to begin tracking the file which is not tracked yet.
 ```
-git checkout -- <file>
-```
-Removes changes in a file which is in the working tree.
-```
 git diff
 ```
 Shows changes between what is in the working tree and the staging area.
@@ -119,6 +115,13 @@ Lists the commits and shows the difference (the patch output) introduced in each
 git commit --amend
 ```
 Replaces the last commit entirely with a new, improved commit that pushes the old commit out of the way and puts the new commit in its place. Effectively, it’s as if the previous commit never happened, and it won’t show up in your repository history.
-
+```
+git reset HEAD <file>
+```
+Unstages the staged file.
+```
+git checkout -- <file>
+```
+Removes changes in a file which is in the working tree.
 ## References
 1. [Pro Git](https://git-scm.com/book/en/v2)
