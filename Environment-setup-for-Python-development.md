@@ -1,2 +1,2 @@
 - [Environment setup for Python development](#environment-setup-for-python-development)
-- [Basic types definition](#basic-types-definition)
+  - [Code editors and IDEs](#code-editors-and-ides)
