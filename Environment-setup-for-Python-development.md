@@ -1,1 +1,2 @@
-Environment setup for Python development
+- [Environment setup for Python development](#environment-setup-for-python-development)
+- [Basic types definition](#basic-types-definition)
