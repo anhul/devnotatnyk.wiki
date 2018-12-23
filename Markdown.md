@@ -39,5 +39,5 @@ Result:
 > Note! This is some text.
 
 ### References
-https://github.github.com/gfm/
+[GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
 
