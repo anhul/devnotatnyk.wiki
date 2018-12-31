@@ -32,5 +32,12 @@
       third level
     second level
 
-                  poipoipo
-                              lkjljkk
+- [Contents](#contents)
+- [Git installation and update](#git-installation-and-update)
+- [Git configuration](#git-configuration)
+- [Git project creation](#git-project-creation)
+- [Git basics](#git-basics)
+  - [Recording changes to repository](#recording-changes-to-repository)
+  - [Viewing the commit history](#viewing-the-commit-history)
+  - [Undoing things](#undoing-things)
+  - [Working with remotes](#working-with-remotes)
