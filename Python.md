@@ -5,7 +5,7 @@
 - [Basic types definition](https://github.com/anhul/devnotatnyk/wiki/Basic-types-definition)
 - Mutable vs Immutable and memory allocation
 - Build-in functions 
-- [Handling command line arguments]()
+- [Handling command line arguments](https://github.com/anhul/devnotatnyk/wiki/Handling-command-line-arguments)
 
 
 
