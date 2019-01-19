@@ -144,3 +144,5 @@ crontab -l	prints content of the cron file
 crontab -e	opens crontab for editing
 crontab -r	removes user cron file
 27 23 27 8 4 DISPLAY=:0 gedit	an example how to run an application GUI 
+
+exec bash      refresh bash console
