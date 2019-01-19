@@ -44,3 +44,5 @@ Running from the command line.
 ```
 pydocstyle example.py
 ```
+# References
+1. [Python Code Quality: Tools & Best Practices](https://realpython.com/python-code-quality/)
