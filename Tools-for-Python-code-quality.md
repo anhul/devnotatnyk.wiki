@@ -1,5 +1,7 @@
 ## Linters
 
 ### Pylint
-Installation
-'''sudo apt-get install pylint'''
+Installation on Ubuntu
+```
+sudo apt-get install pylint
+```
