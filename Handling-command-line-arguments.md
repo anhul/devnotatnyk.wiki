@@ -9,4 +9,16 @@ The number of arguments can be obtained by using `len()` function.
 Module `argparse` figures out how to parse command line arguments out of `sys.argv`.
 
 ## Creating a parser
+```
+parser = argparse.ArgumentParser(description="The purpose of the script")
+```
+## Adding arguments
+```
+parser.add_argument("infile", help="md file to be processed")
+```
+    
 
+## Parsing arguments
+```
+args = parser.parse_args()
+```
