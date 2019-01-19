@@ -1,4 +1,4 @@
-## Contents
+## Table Of Contents
 - [Git installation and update](#git-installation-and-update)
 - [Git configuration](#git-configuration)
 - [Git project creation](#git-project-creation)
