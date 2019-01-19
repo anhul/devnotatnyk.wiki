@@ -46,3 +46,4 @@ pydocstyle example.py
 ```
 # References
 1. [Python Code Quality: Tools & Best Practices](https://realpython.com/python-code-quality/)
+2. [Pylint User Manual](https://pylint.readthedocs.io/en/latest/index.html)
