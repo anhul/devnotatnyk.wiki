@@ -7,3 +7,6 @@ The number of arguments can be obtained by using `len()` function.
 
 # Module `argsparse`
 Module `argparse` figures out how to parse command line arguments out of `sys.argv`.
+
+## Creating a parser
+
