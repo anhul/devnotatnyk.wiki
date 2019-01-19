@@ -35,3 +35,12 @@ Uninstallation.
 ```
 sudo pip3 uninstall pycodestyle
 ```
+## pydocstyle
+Installation on Ubuntu for Python 3.
+```
+sudo pip3 install pydocstyle
+```
+Running from the command line.
+```
+pydocstyle example.py
+```
