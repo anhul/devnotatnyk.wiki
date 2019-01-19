@@ -6,3 +6,4 @@ The other list elements `sys.argv[1]` to `sys.argv[n]` are the command line argu
 The number of arguments can be obtained by using `len()` function.
 
 # Module `argsparse`
+Module `argparse` figures out how to parse command line arguments out of `sys.argv`.
