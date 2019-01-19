@@ -7,10 +7,31 @@ sudo apt-get install pylint
 ```
 Running from the command line.
 ```
-pylint 
+pylint example.py
 ```
 ### PyFlakes
 Installation on Ubuntu for Python 3.
 ```
-pip3 install pyflakes
+sudo pip3 install pyflakes
+```
+Running from the command line.
+```
+pyflakes example.py
+```
+## pycodestyle
+Installation on Ubuntu for Python 3.
+```
+sudo pip3 install pycodestyle
+```
+Running from the command line.
+```
+pycodestyle example.py
+```
+Upgrade.
+```
+sudo pip3 install --upgrade pycodestyle
+```
+Uninstallation.
+```
+sudo pip3 uninstall pycodestyle
 ```
