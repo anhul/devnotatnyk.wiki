@@ -1,2 +1,2 @@
-# Module sys
-# Module argsparse
+# Module `sys`
+# Module `argsparse`
