@@ -1,4 +1,4 @@
-## Contents
+## Table of Contents
 - [Environment setup for Python development](https://github.com/anhul/devnotatnyk/wiki/Environment-setup-for-Python-development)
   - [Python package management](https://github.com/anhul/devnotatnyk/wiki/Python-package-management)
   - [Tools for Python code quality](https://github.com/anhul/devnotatnyk/wiki/Tools-for-Python-code-quality)
