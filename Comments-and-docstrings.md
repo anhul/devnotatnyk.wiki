@@ -9,3 +9,11 @@ All modules should normally have docstrings, and all functions and classes expor
 ### Multi-line docstrings
 
 ### Main docstring formats
+
+**reStructuredText**
+
+**Google**
+
+**Epytext (Javadoc based)**
+
+**Numpydoc**
