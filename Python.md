@@ -9,6 +9,8 @@
 - Build-in functions 
 - [Working with files](https://github.com/anhul/devnotatnyk/wiki/Working-with-files)
 - [Handling command line arguments](https://github.com/anhul/devnotatnyk/wiki/Handling-command-line-arguments)
+- [Exception Handling](https://github.com/anhul/devnotatnyk/wiki/Exception-Handling)
+- []()
 
 
 
