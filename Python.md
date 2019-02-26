@@ -3,6 +3,7 @@
   - [Python package management](https://github.com/anhul/devnotatnyk/wiki/Python-package-management)
   - [Tools for Python code quality](https://github.com/anhul/devnotatnyk/wiki/Tools-for-Python-code-quality)
 - [Working with Python editors and IDEs](https://github.com/anhul/devnotatnyk/wiki/Working-with-Python-editors-and-IDEs)
+- [Comments and docstrings](https://github.com/anhul/devnotatnyk/wiki/Comments-and-docstrings)
 - [Basic types definition](https://github.com/anhul/devnotatnyk/wiki/Basic-types-definition)
 - Mutable vs Immutable and memory allocation
 - Build-in functions 
