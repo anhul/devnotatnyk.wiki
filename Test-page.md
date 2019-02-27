@@ -32,8 +32,8 @@
       third level
     second level
 
-- [Contents](#contents)
-- [Git installation and update](#git-installation-and-update)
+- [Contents](#contents)              d
+- [Git  installation                           and update](#git-installation-and-update)
 - [Git configuration](#git-configuration)
 - [Git project creation](#git-project-creation)
 - [Git basics](#git-basics)
