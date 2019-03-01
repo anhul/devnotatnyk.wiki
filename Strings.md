@@ -26,4 +26,7 @@ or
 >>> "The sum of {a} and {b} equals {c}".format(a=a, b=b, c=c)
 'The sum of 2 and 4 equals 6'
 ```
- 
+ ## References
+1. [Strings and Character Data in Python](https://realpython.com/python-strings/)
+2. [Python String Formatting Best Practices](https://realpython.com/python-string-formatting/#which-string-formatting-method-should-you-use)
+3. [Python 3's f-Strings: An Improved String Formatting Syntax (Guide)](https://realpython.com/python-f-strings/#f-strings-a-new-and-improved-way-to-format-strings-in-python)
