@@ -141,6 +141,32 @@ ValueError: Only possitive values are supported
 
 ```
 
+## User-defined exceptions
+Programs may name their own exceptions by creating a new exception class. Exceptions should typically be derived from the Exception class, either directly or indirectly.
+
+Exception classes can be defined which do anything any other class can do, but are usually kept simple, often only offering a number of attributes that allow information about the error to be extracted by handlers for the exception. When creating a module that can raise several distinct errors, a common practice is to create a base class for exceptions defined by that module, and subclass that to create specific exception classes for different error conditions:
+```python
+class NegativeValueError(ValueError):
+    """
+    Raise an exception in case of negative value
+    """
+    def __init__(self, message, value):
+        self.message = message
+        self.value = value
+
+x = -2
+if x < 0:
+    raise NegativeValueError("Negative values are  not supported", x)
+```
+```shell
+Traceback (most recent call last):
+  File "/home/andriy/Workspace/test.py", line 10, in <module>
+    raise NegativeValueError("Negative values are  not supported", x)
+__main__.NegativeValueError: ('Negative values are  not supported', -2)
+
+Process finished with exit code 1
+```
+
 ## References
 1. [Exception and Error Handling in Python](https://www.datacamp.com/community/tutorials/exception-handling-python)
 2. [Built-in Exceptions](https://docs.python.org/3/library/exceptions.html)
