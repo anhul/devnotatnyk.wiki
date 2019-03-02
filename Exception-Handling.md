@@ -1,3 +1,4 @@
+## Catching exceptions
 An example where there is an attempt to read file which does not exist.
 ```python
 with open("testfile.txt") as tf:
@@ -12,9 +13,7 @@ Traceback (most recent call last):
 FileNotFoundError: [Errno 2] No such file or directory: 'testfile.txt'
 
 Process finished with exit code 1
-
 ```
-## Catching exceptions
 ### The `try-except` block
 
 The `try` and `except` block in Python is used to catch and handle exceptions. 
@@ -172,3 +171,4 @@ Process finished with exit code 1
 ## References
 1. [Exception and Error Handling in Python](https://www.datacamp.com/community/tutorials/exception-handling-python)
 2. [Built-in Exceptions](https://docs.python.org/3/library/exceptions.html)
+3. [Errors ans Exeptions](https://docs.python.org/3/tutorial/errors.html)
