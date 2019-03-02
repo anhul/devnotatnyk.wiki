@@ -15,7 +15,7 @@ Process finished with exit code 1
 
 ```
 ## Catching exceptions
-**try-except block**
+### The `try-except` block
 
 The `try` and `except` block in Python is used to catch and handle exceptions. 
 - In the `try` clause, all statements are executed until an exception is encountered.
@@ -76,11 +76,53 @@ except PermissionError:
 
 print("Proceed execution")
 ```
+### The `try-except-else` block
+Using the `else` statement, you can instruct a program to execute a certain block of code only in the absence of exceptions.
+```python
+try:
+    with open("testfile.txt") as tf:
+        lines = tf.readlines()
+    print("try block successfully finished")
+except FileNotFoundError:
+    print("Specified file was not found")
+else:
+    print("No exceptions. Add some code here ")
 
+print("Proceed execution")
+```
+
+```shell
+try block successfully finished
+No exceptions. Add some code here 
+Proceed execution
+```
+### The `try-except-[else-]finally` block
+`finally` enables you to execute sections of code that should always run, with or without any previously encountered exceptions. May be useful to implement some sort of action to clean up after executing your code.
 
 ```python
+import sys
+try:
+    with open("testfile.txt") as tf:
+        lines = tf.readlines()
+    print("try block successfully finished")
+    sys.exit()
+except FileNotFoundError:
+    print("Specified file was not found")
+    sys.exit()
+else:
+    print("No exceptions. Add some code here ")
+finally:
+    print("Perform some clean up here")
 ```
+**With exception**
 ```shell
+Specified file was not found
+Perform some clean up here
+```
+**Without exception**
+```shell
+try block successfully finished
+Perform some clean up here
 ```
 
 ## References
