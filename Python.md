@@ -12,6 +12,7 @@
 - [Handling command line arguments](https://github.com/anhul/devnotatnyk/wiki/Handling-command-line-arguments)
 - [Exception Handling](https://github.com/anhul/devnotatnyk/wiki/Exception-Handling)
 - [Style Guide for Python Code](https://github.com/anhul/devnotatnyk/wiki/Style-Guide-for-Python-Code)
+- [Web scraping in Python](https://github.com/anhul/devnotatnyk/wiki/Web-scraping-in-Python)
 
 
 
