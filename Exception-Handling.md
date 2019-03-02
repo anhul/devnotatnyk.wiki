@@ -166,6 +166,8 @@ __main__.NegativeValueError: ('Negative values are  not supported', -2)
 
 Process finished with exit code 1
 ```
+## The AssertionError Exception
+**TODO**
 
 ## References
 1. [Exception and Error Handling in Python](https://www.datacamp.com/community/tutorials/exception-handling-python)
