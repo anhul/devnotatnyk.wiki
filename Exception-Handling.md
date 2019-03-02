@@ -14,6 +14,75 @@ FileNotFoundError: [Errno 2] No such file or directory: 'testfile.txt'
 Process finished with exit code 1
 
 ```
+## Catching exceptions
+**try-except block**
+
+The `try` and `except` block in Python is used to catch and handle exceptions. 
+- In the `try` clause, all statements are executed until an exception is encountered.
+- `except` is used to catch and handle the exception(s) that are encountered in the try clause.
+
+Basic example of exception handling without indication which exception is supposed to be handled.
+```python
+try:
+    with open("testfile.txt") as tf:
+        lines = tf.readlines()
+except:
+    print("Some error has happened. Not clear which one")
+print("Proceed execution")
+```
+It is not recommended to handle exceptions is this way since we do not know what actually has happened.
+All exceptions are caught in this case.
+```shell
+Some error has happened
+Proceed execution
+
+Process finished with exit code 0
+
+```
+Similar but with explicit indication that we are catching all exception belonging to the Exception class which is parent class for almost all exceptions.
+```python
+try:
+    with open("testfile.txt") as tf:
+        lines = tf.readlines()
+except Exception as error:
+    print(error)
+
+print("Proceed execution")
+```
+```shell
+[Errno 2] No such file or directory: 'testfile.txt'
+Proceed execution
+```
+The best way is to use exception which is expected in each specific case.
+```python
+try:
+    with open("testfile.txt") as tf:
+        lines = tf.readlines()
+except FileNotFoundError:
+    print("Specified file was not found")
+    print("Do something")
+
+print("Proceed execution")
+```
+Several exceptions are allowed either.
+```python
+try:
+    with open("testfile.txt") as tf:
+        lines = tf.readlines()
+except FileNotFoundError:
+    print("Specified file was not found")
+except PermissionError:
+    print("Check permission to read file")
+
+print("Proceed execution")
+```
+
+
+```python
+```
+```shell
+```
+
 ## References
 1. [Exception and Error Handling in Python](https://www.datacamp.com/community/tutorials/exception-handling-python)
 2. [Built-in Exceptions](https://docs.python.org/3/library/exceptions.html)
