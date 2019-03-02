@@ -125,6 +125,22 @@ try block successfully finished
 Perform some clean up here
 ```
 
+## Raising exceptions
+
+We can use `raise` to throw an exception if a condition occurs. The statement can be complemented with a custom exception.
+```python
+x = -2
+if x < 0:
+    raise ValueError("Only possitive values are supported")
+```
+```shell
+Traceback (most recent call last):
+  File "/home/andriy/Workspace/test.py", line 3, in <module>
+    raise ValueError("Only possitive values are supported")
+ValueError: Only possitive values are supported
+
+```
+
 ## References
 1. [Exception and Error Handling in Python](https://www.datacamp.com/community/tutorials/exception-handling-python)
 2. [Built-in Exceptions](https://docs.python.org/3/library/exceptions.html)
