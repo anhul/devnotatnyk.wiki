@@ -8,6 +8,7 @@
 - [Strings](https://github.com/anhul/devnotatnyk/wiki/Strings)
 - Mutable vs Immutable and memory allocation
 - Build-in functions 
+- [Regular Expressions](https://github.com/anhul/devnotatnyk/wiki/Regular-Expressions)
 - [Working with files](https://github.com/anhul/devnotatnyk/wiki/Working-with-files)
 - [Handling command line arguments](https://github.com/anhul/devnotatnyk/wiki/Handling-command-line-arguments)
 - [Exception Handling](https://github.com/anhul/devnotatnyk/wiki/Exception-Handling)
