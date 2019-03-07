@@ -9,7 +9,7 @@ Complete list of metacharacters
 - `^` as the first character in the character class has special meaning, `[^ab]` matches any character except `a` and `b`.
 
 ## RE syntax 
-**Symbols matching characters**
+**Character matching symbols**
 
 `.`
 
@@ -48,3 +48,18 @@ Matches any alphanumeric character; this is equivalent to the class `[a-zA-Z0-9_
 Matches any non-alphanumeric character; this is equivalent to the class `[^a-zA-Z0-9_]`.
 
 **Symbols used to repeat things**
+
+`*`
+
+Causes the resulting RE to match 0 or more repetitions of the preceding RE, as many repetitions as are possible.
+-  `ab*` will match `a`, `ab`, or `abbbbbb...`.
+
+`+`
+
+Causes the resulting RE to match 1 or more repetitions of the preceding RE. 
+- `ab+` will match `ab` or `abb...`, it will not match just `a`.
+
+`?`
+
+Causes the resulting RE to match 0 or 1 repetitions of the preceding RE. 
+- `ab?` will match either `a` or `ab`.
