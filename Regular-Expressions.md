@@ -39,6 +39,7 @@ Matches any whitespace character; this is equivalent to the class `[ \t\n\r\f\v]
 `\S`
 
 Matches any non-whitespace character; this is equivalent to the class `[^ \t\n\r\f\v]`.
+
 `\w`
 
 Matches any alphanumeric character; this is equivalent to the class `[a-zA-Z0-9_]`.
