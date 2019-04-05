@@ -7,3 +7,5 @@
 * [Shell](https://github.com/anhul/devnotatnyk/wiki/Shell)
 
 * [Markdown](https://github.com/anhul/devnotatnyk/wiki/Markdown)
+
+* [Useful Resources](https://github.com/anhul/devnotatnyk/wiki/Useful-Resources)
