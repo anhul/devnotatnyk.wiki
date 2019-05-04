@@ -43,10 +43,10 @@ Result:
 Markdown table syntax is quite simple. It does not allow row or cell spanning as well as putting multi-line text in a cell. The first row is always the header followed by an extra line with dashes "-" and optional colons ":" for forcing column alignment. 
 
 | Tables   |      Are      |  Cool |
-|----------|-------------  |------:|
+|:---------|:-------------:|------:|
 | col 1 is |  left-aligned | $1600 |
 | col 2 is |    centered   |   $12 |
-| col 3 is | right-aligned |    $1 |
+| col 3    | right-aligned |    $1 |
 
 ### References
 [1. GitHub Flavored Markdown Spec](https://github.github.com/gfm/)
