@@ -14,11 +14,11 @@ pip3 -v
 
 ```
 ### Main commands
-Show help for commands
+Show help for commands.
 ```
 pip3 help
 ```
-Show help for specific <command>
+Show help for the specific command.
 ```
 pip3 help <command>
 ```
