@@ -164,5 +164,12 @@ git remote rename <remote_old> <remote_new>
 ```
 Changes a remote’s shortname.
 
+### Git branches
+```
+git branch
+```
+Lists all local branches
+### Working with remote branches
+
 ## References
 1. [Pro Git](https://git-scm.com/book/en/v2)
