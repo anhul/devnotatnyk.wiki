@@ -170,6 +170,216 @@ git branch
 ```
 Lists all local branches
 ### Working with remote branches
+```
+git remote show <remote>
+```
+Lists the URL for the remote repository as well as the tracking branch information.
+
+```
+eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (toberemote)
+$ git checkout master
+Switched to branch 'master'
+Your branch is up to date with 'origin/master'.
+
+eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (master)
+$ git branch new_remote_branch
+
+eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (master)
+$ git branch
+  maptoremote
+* master
+  new_remote_branch
+  toberemote
+
+eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (master)
+$ git status
+On branch master
+Your branch is up to date with 'origin/master'.
+
+nothing to commit, working tree clean
+
+eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (master)
+$ git push origin new_remote_branch
+Total 0 (delta 0), reused 0 (delta 0)
+remote:
+remote: Create a pull request for 'new_remote_branch' on GitHub by visiting:
+remote:      https://github.com/anhul/GitHubTutorial/pull/new/new_remote_branch
+remote:
+To https://github.com/anhul/GitHubTutorial.git
+ * [new branch]      new_remote_branch -> new_remote_branch
+
+eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (master)
+$ git remote show origin
+* remote origin
+  Fetch URL: https://github.com/anhul/GitHubTutorial.git
+  Push  URL: https://github.com/anhul/GitHubTutorial.git
+  HEAD branch: master
+  Remote branches:
+    fix1              tracked
+    fix2_remote       tracked
+    master            tracked
+    new_remote_branch tracked
+    toberemote        tracked
+  Local branches configured for 'git pull':
+    maptoremote merges with remote toberemote
+    master      merges with remote master
+    toberemote  merges with remote toberemote
+  Local refs configured for 'git push':
+    master            pushes to master            (up to date)
+    new_remote_branch pushes to new_remote_branch (up to date)
+    toberemote        pushes to toberemote        (up to date)
+
+eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (master)
+$ git checkout new_remote_branch
+Switched to branch 'new_remote_branch'
+
+eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (new_remote_branch)
+$ git status
+On branch new_remote_branch
+nothing to commit, working tree clean
+
+eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (new_remote_branch)
+$ git checkout master
+Switched to branch 'master'
+Your branch is up to date with 'origin/master'.
+
+eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (master)
+$ git checkout new_remote_branch
+Switched to branch 'new_remote_branch'
+
+eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (new_remote_branch)
+$ git fetch origin
+
+eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (new_remote_branch)
+$ git pull origin
+You asked to pull from the remote 'origin', but did not specify
+a branch. Because this is not the default configured remote
+for your current branch, you must specify a branch on the command line.
+
+eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (new_remote_branch)
+$ git checkout new_remote_branch origin/new_remote_branch
+error: pathspec 'origin/new_remote_branch' did not match any file(s) known to git
+
+eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (new_remote_branch)
+$ git checkout master
+Switched to branch 'master'
+Your branch is up to date with 'origin/master'.
+
+eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (master)
+$ git checkout new_remote_branch origin/new_remote_branch
+error: pathspec 'origin/new_remote_branch' did not match any file(s) known to git
+
+eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (master)
+$ git remote show origin
+* remote origin
+  Fetch URL: https://github.com/anhul/GitHubTutorial.git
+  Push  URL: https://github.com/anhul/GitHubTutorial.git
+  HEAD branch: master
+  Remote branches:
+    fix1              tracked
+    fix2_remote       tracked
+    master            tracked
+    new_remote_branch tracked
+    toberemote        tracked
+  Local branches configured for 'git pull':
+    maptoremote merges with remote toberemote
+    master      merges with remote master
+    toberemote  merges with remote toberemote
+  Local refs configured for 'git push':
+    master            pushes to master            (up to date)
+    new_remote_branch pushes to new_remote_branch (up to date)
+    toberemote        pushes to toberemote        (up to date)
+
+eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (master)
+$ git checkout --track new_remote_branch origin/new_remote_branch
+fatal: missing branch name; try -b
+
+eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (master)
+$ git checkout --track -b new_remote_branch origin/new_remote_branch
+fatal: A branch named 'new_remote_branch' already exists.
+
+eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (master)
+$ git checkout --track origin/new_remote_branch
+fatal: A branch named 'new_remote_branch' already exists.
+
+eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (master)
+$ git checkout new_remote_branch
+Switched to branch 'new_remote_branch'
+
+eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (new_remote_branch)
+$ git branch -u origin/new_remote_branch
+Branch 'new_remote_branch' set up to track remote branch 'new_remote_branch' from 'origin'.
+
+eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (new_remote_branch)
+$ git remote show origin
+* remote origin
+  Fetch URL: https://github.com/anhul/GitHubTutorial.git
+  Push  URL: https://github.com/anhul/GitHubTutorial.git
+  HEAD branch: master
+  Remote branches:
+    fix1              tracked
+    fix2_remote       tracked
+    master            tracked
+    new_remote_branch tracked
+    toberemote        tracked
+  Local branches configured for 'git pull':
+    maptoremote       merges with remote toberemote
+    master            merges with remote master
+    new_remote_branch merges with remote new_remote_branch
+    toberemote        merges with remote toberemote
+  Local refs configured for 'git push':
+    master            pushes to master            (up to date)
+    new_remote_branch pushes to new_remote_branch (up to date)
+    toberemote        pushes to toberemote        (up to date)
+
+eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (new_remote_branch)
+$ git checkout master
+Switched to branch 'master'
+Your branch is up to date with 'origin/master'.
+
+eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (master)
+$ git branch one_more
+
+eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (master)
+$ git push -u origin one_more
+Total 0 (delta 0), reused 0 (delta 0)
+remote:
+remote: Create a pull request for 'one_more' on GitHub by visiting:
+remote:      https://github.com/anhul/GitHubTutorial/pull/new/one_more
+remote:
+To https://github.com/anhul/GitHubTutorial.git
+ * [new branch]      one_more -> one_more
+Branch 'one_more' set up to track remote branch 'one_more' from 'origin'.
+
+eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (master)
+$ git remote show origin
+* remote origin
+  Fetch URL: https://github.com/anhul/GitHubTutorial.git
+  Push  URL: https://github.com/anhul/GitHubTutorial.git
+  HEAD branch: master
+  Remote branches:
+    fix1              tracked
+    fix2_remote       tracked
+    master            tracked
+    new_remote_branch tracked
+    one_more          tracked
+    toberemote        tracked
+  Local branches configured for 'git pull':
+    maptoremote       merges with remote toberemote
+    master            merges with remote master
+    new_remote_branch merges with remote new_remote_branch
+    one_more          merges with remote one_more
+    toberemote        merges with remote toberemote
+  Local refs configured for 'git push':
+    master            pushes to master            (up to date)
+    new_remote_branch pushes to new_remote_branch (up to date)
+    one_more          pushes to one_more          (up to date)
+    toberemote        pushes to toberemote        (up to date)
+
+eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (master)
+$
+
+```
 
 ## References
 1. [Pro Git](https://git-scm.com/book/en/v2)
