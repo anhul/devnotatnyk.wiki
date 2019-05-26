@@ -380,6 +380,10 @@ eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (master)
 $
 
 ```
-
+**Removing remote branches**
+```
+git push <remote> --delete <remote branch>
+```
+Basically all this does is remove the pointer from the server. The Git server will generally keep the data there for a while until a garbage collection runs, so if it was accidentally deleted, it’s often easy to recover.
 ## References
 1. [Pro Git](https://git-scm.com/book/en/v2)
