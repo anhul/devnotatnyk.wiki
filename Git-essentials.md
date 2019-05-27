@@ -168,9 +168,9 @@ Changes a remote’s shortname.
 ```
 git branch
 ```
-Lists all local branches
+Lists all local branches.
 ```
-git branch <branch_name>.
+git branch <branch_name>
 ```
 Creates new branch <branch_name>.
 ```
@@ -185,13 +185,14 @@ Creates new branch and switches to it.
 git branch -d
 ```
 Deletes branch.
+
 ### Merging branches
-Before to merge switch to the branch you are going to merge to.
+Switch to the branch you are going to merge to.
 ```
 e.g.:
 git checkout master
 ``` 
-Merge <user_brach> to master. All commits from the <user_branch> will be integrated into master branch. If merge is automatic the is nothing to commit.
+Merge <user_brach> to master. All commits from the <user_branch> will be integrated into master branch. If merge is automatic there is nothing to commit.
 ```
 git merge <user_brach>
 ```
@@ -210,11 +211,6 @@ git remote show <remote>
 Lists the URL for the remote repository as well as the tracking branch information.
 
 ```
-eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (toberemote)
-$ git checkout master
-Switched to branch 'master'
-Your branch is up to date with 'origin/master'.
-
 eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (master)
 $ git branch new_remote_branch
 
@@ -262,79 +258,6 @@ $ git remote show origin
     master            pushes to master            (up to date)
     new_remote_branch pushes to new_remote_branch (up to date)
     toberemote        pushes to toberemote        (up to date)
-
-eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (master)
-$ git checkout new_remote_branch
-Switched to branch 'new_remote_branch'
-
-eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (new_remote_branch)
-$ git status
-On branch new_remote_branch
-nothing to commit, working tree clean
-
-eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (new_remote_branch)
-$ git checkout master
-Switched to branch 'master'
-Your branch is up to date with 'origin/master'.
-
-eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (master)
-$ git checkout new_remote_branch
-Switched to branch 'new_remote_branch'
-
-eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (new_remote_branch)
-$ git fetch origin
-
-eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (new_remote_branch)
-$ git pull origin
-You asked to pull from the remote 'origin', but did not specify
-a branch. Because this is not the default configured remote
-for your current branch, you must specify a branch on the command line.
-
-eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (new_remote_branch)
-$ git checkout new_remote_branch origin/new_remote_branch
-error: pathspec 'origin/new_remote_branch' did not match any file(s) known to git
-
-eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (new_remote_branch)
-$ git checkout master
-Switched to branch 'master'
-Your branch is up to date with 'origin/master'.
-
-eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (master)
-$ git checkout new_remote_branch origin/new_remote_branch
-error: pathspec 'origin/new_remote_branch' did not match any file(s) known to git
-
-eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (master)
-$ git remote show origin
-* remote origin
-  Fetch URL: https://github.com/anhul/GitHubTutorial.git
-  Push  URL: https://github.com/anhul/GitHubTutorial.git
-  HEAD branch: master
-  Remote branches:
-    fix1              tracked
-    fix2_remote       tracked
-    master            tracked
-    new_remote_branch tracked
-    toberemote        tracked
-  Local branches configured for 'git pull':
-    maptoremote merges with remote toberemote
-    master      merges with remote master
-    toberemote  merges with remote toberemote
-  Local refs configured for 'git push':
-    master            pushes to master            (up to date)
-    new_remote_branch pushes to new_remote_branch (up to date)
-    toberemote        pushes to toberemote        (up to date)
-
-eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (master)
-$ git checkout --track new_remote_branch origin/new_remote_branch
-fatal: missing branch name; try -b
-
-eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (master)
-$ git checkout --track -b new_remote_branch origin/new_remote_branch
-fatal: A branch named 'new_remote_branch' already exists.
-
-eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (master)
-$ git checkout --track origin/new_remote_branch
-fatal: A branch named 'new_remote_branch' already exists.
 
 eanhuli@UA-00000286 MINGW64 /h/Gitrepo/GitHubTutorial (master)
 $ git checkout new_remote_branch
