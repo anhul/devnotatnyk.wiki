@@ -169,6 +169,14 @@ Changes a remote’s shortname.
 git branch
 ```
 Lists all local branches
+```
+git branch <branch_name>.
+```
+Creates new branch <branch_name>.
+```
+git checkout <branch_name>
+```
+Switches to the <branch_name>.
 ### Working with remote branches
 ```
 git remote show <remote>
