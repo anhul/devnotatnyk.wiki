@@ -177,6 +177,32 @@ Creates new branch <branch_name>.
 git checkout <branch_name>
 ```
 Switches to the <branch_name>.
+```
+git checkout -b <branch_name>
+```
+Creates new branch and switches to it.
+```
+git branch -d
+```
+Deletes branch.
+### Merging branches
+Before to merge switch to the branch you are going to merge to.
+```
+e.g.:
+git checkout master
+``` 
+Merge <user_brach> to master. All commits from the <user_branch> will be integrated into master branch. If merge is automatic the is nothing to commit.
+```
+git merge <user_brach>
+```
+It is possible to make merge but incorporate all <user_branch> commits into one merge commit.
+```
+git merge --squash <user_branch>
+```
+```
+git commit
+git commit -m "..."
+```
 ### Working with remote branches
 ```
 git remote show <remote>
