@@ -130,6 +130,10 @@ Unstages the staged file.
 git checkout -- <file>
 ```
 Removes changes in a file which is in the working tree.
+```
+git reset --hard HEAD^
+```
+Removes the last commit.
 ### Working with remotes
 ```
 git remote
