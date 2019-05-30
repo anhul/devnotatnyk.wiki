@@ -117,6 +117,10 @@ Lists the <n> last commits.
 git log -p
 ```
 Lists the commits and shows the difference (the patch output) introduced in each commit.
+```
+git log --pretty=oneline
+```
+Prints each commit information on a single line.
 ### Undoing things
 ```
 git commit --amend
