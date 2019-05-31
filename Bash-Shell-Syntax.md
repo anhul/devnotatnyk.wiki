@@ -9,7 +9,6 @@ Bash stands for Bourne Again Shell and it is the default shell on many Linux dis
 - Integer arithmetic in any base from two to sixty-four
 
 ## Variables
-no whitespace is allowed between the variable name, the equals sign, and the value
 
 ```bash
 #!/bin/bash
@@ -30,6 +29,8 @@ echo $var1
 echo $UPPER
 echo $_underscr
 ```
+>Note! No whitespace is allowed between the variable name, the equals sign, and the value
+
 ## References
 1. [1](http://www.compciv.org/topics/bash/variables-and-substitution/)
 2. [2](https://linuxconfig.org/bash-scripting-tutorial-for-beginners)
