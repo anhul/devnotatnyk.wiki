@@ -9,6 +9,8 @@ Bash stands for Bourne Again Shell and it is the default shell on many Linux dis
 - Integer arithmetic in any base from two to sixty-four
 
 ## Variables
+no whitespace is allowed between the variable name, the equals sign, and the value
+
 ```bash
 #!/bin/bash
 # Variable name examples
