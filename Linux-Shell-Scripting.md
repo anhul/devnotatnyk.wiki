@@ -17,3 +17,5 @@ To print default shell.
 ```
 echo $SHELL
 ```
+## Writing Shell Scripts
+Shell script file name format: **my_script.sh** 
