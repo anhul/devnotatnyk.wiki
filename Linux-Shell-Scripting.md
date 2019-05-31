@@ -35,7 +35,7 @@ Execute script
 ```
 ./my_script.sh
 ```
-Execute script explicitly using bash
+Execute script explicitly using bash shell interpreter.
 ```
 bash my_script.sh
 ```
