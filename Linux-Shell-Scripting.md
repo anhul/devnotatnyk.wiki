@@ -18,4 +18,13 @@ To print default shell.
 echo $SHELL
 ```
 ## Writing Shell Scripts
-Shell script file name format: **my_script.sh** 
+Shell script file name format: **`my_script.sh`** 
+
+An example script.
+```
+#!/bin/bash
+pwd
+echo "Script example"
+```
+Before to run scriptkdk 
+```
