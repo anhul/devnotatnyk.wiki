@@ -39,3 +39,4 @@ Execute script explicitly using bash shell interpreter.
 ```
 bash my_script.sh
 ```
+## References
