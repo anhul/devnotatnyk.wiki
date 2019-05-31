@@ -25,7 +25,7 @@ The first line is called a **`hashbang`** or **`shebang`**. It tells Unix that t
 ```
 #!/bin/bash
 pwd
-echo "Script example" //print to screen
+echo "Script example"
 ```
 Give to the script execute permission to make it runnable.
 ```
@@ -34,4 +34,8 @@ chmode +x my_script.sh
 Execute script
 ```
 ./my_script.sh
+```
+Execute script explicitly using bash
+```
+bash my_script.sh
 ```
