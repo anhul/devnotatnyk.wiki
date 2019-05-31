@@ -40,3 +40,4 @@ Execute script explicitly using bash shell interpreter.
 bash my_script.sh
 ```
 ## References
+[Bash Scripting Tutorial for Beginners](https://linuxconfig.org/bash-scripting-tutorial-for-beginners)
