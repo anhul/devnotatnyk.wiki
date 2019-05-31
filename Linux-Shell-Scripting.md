@@ -21,10 +21,17 @@ echo $SHELL
 Shell script file name format: **`my_script.sh`** 
 
 An example script.
+The first line is called a **`hashbang`** or **`shebang`**. It tells Unix that this script should be run through the **`/bin/bash`** shell.
 ```
 #!/bin/bash
 pwd
-echo "Script example"
+echo "Script example" //print to screen
 ```
-Before to run scriptkdk 
+Give to the script execute permission to make it runnable.
+```
+chmode +x my_script.sh
+```
+Execute script
+```
+./my_script.sh
 ```
