@@ -9,3 +9,5 @@
 * [Markdown](https://github.com/anhul/devnotatnyk/wiki/Markdown)
 
 * [Useful Resources](https://github.com/anhul/devnotatnyk/wiki/Useful-Resources)
+
+* Linux 
