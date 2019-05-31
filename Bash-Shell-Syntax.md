@@ -9,3 +9,7 @@ Bash stands for Bourne Again Shell and it is the default shell on many Linux dis
 - Integer arithmetic in any base from two to sixty-four
 
 ## Variables
+
+## References
+1. [1](http://www.compciv.org/topics/bash/variables-and-substitution/)
+2. [2](https://linuxconfig.org/bash-scripting-tutorial-for-beginners)
