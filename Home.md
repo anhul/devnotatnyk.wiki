@@ -10,4 +10,4 @@
 
 * [Useful Resources](https://github.com/anhul/devnotatnyk/wiki/Useful-Resources)
 
-* Linux 
+* [Linux](https://github.com/anhul/devnotatnyk/wiki/Linux) 
