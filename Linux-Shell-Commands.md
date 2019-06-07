@@ -17,3 +17,8 @@ Appends the line of text to the file.
 ```
 echo "next_line" >> file1.txt
 ```
+## Printing folder content
+Lists only hidden files in a folder
+```
+ls -ld .?*
+```
