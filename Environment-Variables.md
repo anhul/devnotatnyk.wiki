@@ -20,6 +20,8 @@ By convention, these types of variables are usually defined using all capital le
 ## Printing Shell and Environmental Variables
 Each shell session keeps track of its own shell and environmental variables. We can access these in a few different ways.
 
+**Environmental variables**
+
 We can see a list of all of our environmental variables by using the `env` or `printenv` commands.
 ```bash
 printenv
@@ -36,4 +38,10 @@ printenv <VAR>
 Using `echo` command:
 ```
 echo $HOME
+```
+**Shell variables**
+
+The set command can be used to show shell variables. If we type set without any additional parameters, we will get a list of all shell variables, environmental variables, local variables, and shell functions:
+```
+set
 ```
