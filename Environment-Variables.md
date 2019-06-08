@@ -95,4 +95,14 @@ MYVAR=8
 ```
 > Note! Environmental variables are only passed to child processes. There isn't a built-in way of transferring environmental variables to the parent shell from the child one. When we exit child process its environment is destroyed.
 
+## Removing variables
+To change environmental variable to back into a shell variable:
+```
+export -n <VAR>
+```
+To completely remove a variable, either shell or environmental.
+```
+unset <VAR>
+```
+
 1. [How To Read and Set Environmental and Shell Variables](https://www.digitalocean.com/community/tutorials/how-to-read-and-set-environmental-and-shell-variables-on-a-linux-vps)
