@@ -25,13 +25,17 @@ Each shell session keeps track of its own shell and environmental variables. We 
 We can see a list of all of our environmental variables by using the `env` or `printenv` commands.
 ```bash
 printenv
-OR
+```
+or
+```
 env
 ```
 Specific environmental variable can be printed in the following way:
 ```
 printenv <VAR>
-
+```
+e.g:
+```
 ~$ printenv HOME
 /home/andriy
 ```
@@ -44,4 +48,8 @@ echo $HOME
 The set command can be used to show shell variables. If we type set without any additional parameters, we will get a list of all shell variables, environmental variables, local variables, and shell functions:
 ```
 set
+```
+To filter out shell functions the next command can be used:
+```
+(set -o posix; set)
 ```
