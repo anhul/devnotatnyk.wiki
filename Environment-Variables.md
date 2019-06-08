@@ -21,7 +21,7 @@ By convention, these types of variables are usually defined using all capital le
 Each shell session keeps track of its own shell and environmental variables. We can access these in a few different ways.
 
 We can see a list of all of our environmental variables by using the `env` or `printenv` commands.
-```
+```bash
 printenv
 OR
 env
