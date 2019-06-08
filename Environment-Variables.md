@@ -1,1 +1,39 @@
--
+## General
+
+**Environmental variables** are variables that are defined for the current shell and are inherited by any child shells or processes. Environmental variables are used to pass information into processes that are spawned from the shell.
+
+**Shell variables** are variables that are contained exclusively within the shell in which they were set or defined. They are often used to keep track of ephemeral data, like the current working directory.
+```
+~$ MYVAR=8
+~$ echo $MYVAR
+8
+~$ bash           //starts new bash shell
+~$ echo $MYVAR
+                  //MYVAR is not visible within the new bash
+~$ exit           //back to the previous bash
+exit
+~$ echo $MYVAR
+8
+```
+By convention, these types of variables are usually defined using all capital letters. This helps users distinguish environmental variables within other contexts.
+
+## Printing Shell and Environmental Variables
+Each shell session keeps track of its own shell and environmental variables. We can access these in a few different ways.
+
+We can see a list of all of our environmental variables by using the `env` or `printenv` commands.
+```
+printenv
+OR
+env
+```
+Specific environmental variable can be printed in the following way.
+```
+printenv <VAR>
+
+~$ printenv HOME
+/home/andriy
+```
+Using `echo` command
+```
+echo $HOME
+```
