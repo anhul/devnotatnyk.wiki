@@ -70,7 +70,7 @@ e.g:
 ~$ cd $VAR1
 ~/Documents$
 ```
-The next examples describes how to create environment variable and pass it to the child proceed and what happens when we back to the parent process.
+The next example describes how to create environment variable and pass it to the child process and what happens when we back to the parent process.
 ```
 ~$ MYVAR=8                //shell variable created
 ~$ printenv | grep MYVAR  //shell variable not printed
@@ -94,7 +94,7 @@ exit
 MYVAR=8
 ~$ printenv | grep NEWVAR //variable is not visible from within the parent process
 ```
-> Note! Environmental variables are only passed to child processes. There isn't a built-in way of transferring environmental variables to the parent shell from the child one. When we exit child process its environment is destroyed.
+**Note!** Environmental variables are only passed to child processes. There isn't a built-in way of transferring environmental variables to the parent shell from the child one. When we exit child process its environment is destroyed.
 
 ## Removing variables
 To change environmental variable to back into a shell variable:
@@ -105,5 +105,18 @@ To completely remove a variable, either shell or environmental.
 ```
 unset <VAR>
 ```
+## Common Environmental and Shell Variables
+
+**SHELL:** This describes the shell that will be interpreting any commands you type in.
+
+**USER:** The current logged in user.
+
+**PWD:** The current working directory.
+
+**OLDPWD:** The previous working directory. This is kept by the shell in order to switch back to your previous directory by running `cd -`.
+
+**PATH:** A list of directories that the system will check when looking for commands. When a user types in a command, the system will check directories in this order for the executable.
+
+**HOME:** The current user's home directory.
 
 1. [How To Read and Set Environmental and Shell Variables](https://www.digitalocean.com/community/tutorials/how-to-read-and-set-environmental-and-shell-variables-on-a-linux-vps)
