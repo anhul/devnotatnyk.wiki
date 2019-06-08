@@ -73,12 +73,16 @@ MYVAR=8
 ~$ bash                   //start child bash session
 ~$ printenv | grep MYVAR  //variable is visible in child bash session
 MYVAR=8
+~$ NEWVAR=9               //create new shell variable in child process
+~$ export NEWVAR          //make the environment variable
+~$ printenv | grep NEWVAR
+NEWVAR=9
 ~$ exit                   //back to the parent bash session
 exit
 ~$ printenv | grep MYVAR
 MYVAR=8
-
+~$ printenv | grep NEWVAR //variable is not visible from within the parent process
 ```
-
+! Note: environmental variables are only passed to child processes. There isn't a built-in way of setting environmental variables of the parent shell. When we exit child process its environment is destroyed.
 
 1. [How To Read and Set Environmental and Shell Variables](https://www.digitalocean.com/community/tutorials/how-to-read-and-set-environmental-and-shell-variables-on-a-linux-vps)
