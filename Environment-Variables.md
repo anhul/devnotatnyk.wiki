@@ -53,3 +53,4 @@ To filter out shell functions the next command can be used:
 ```
 (set -o posix; set)
 ```
+1. [How To Read and Set Environmental and Shell Variables](https://www.digitalocean.com/community/tutorials/how-to-read-and-set-environmental-and-shell-variables-on-a-linux-vps)
