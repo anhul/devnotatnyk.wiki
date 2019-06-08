@@ -57,6 +57,7 @@ To filter out shell functions the next command can be used:
 
 To make an environment variable create the shell variable and apply `export` command:
 ```
+<VAR>=<value>
 export <VAR>
 ```
 One line command:
