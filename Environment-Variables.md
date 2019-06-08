@@ -83,6 +83,6 @@ exit
 MYVAR=8
 ~$ printenv | grep NEWVAR //variable is not visible from within the parent process
 ```
-! Note: environmental variables are only passed to child processes. There isn't a built-in way of setting environmental variables of the parent shell. When we exit child process its environment is destroyed.
+> Note! Environmental variables are only passed to child processes. There isn't a built-in way of setting environmental variables of the parent shell. When we exit child process its environment is destroyed.
 
 1. [How To Read and Set Environmental and Shell Variables](https://www.digitalocean.com/community/tutorials/how-to-read-and-set-environmental-and-shell-variables-on-a-linux-vps)
