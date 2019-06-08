@@ -119,4 +119,25 @@ unset <VAR>
 
 **HOME:** The current user's home directory.
 
+## Prepending and appending PATH variable
+
+Appending `PATH` variable 
+```
+PATH=$PATH:<new_path>:<another_path>
+```
+Prepending `PATH` variable 
+```
+PATH=<new_path>:<another_path>$PATH:
+```
+e.g:
+```
+~$ printenv PATH
+/home/andriy/bin:/home/andriy/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin
+$ PATH=$PATH:~/app1
+andriy@andriy-Lenovo-ideapad-510-15IKB:~$ printenv PATH
+/home/andriy/bin:/home/andriy/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/andriy/app1
+~$ PATH=~/app2:$PATH
+andriy@andriy-Lenovo-ideapad-510-15IKB:~$ printenv PATH
+/home/andriy/app2:/home/andriy/bin:/home/andriy/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/andriy/app1
+```
 1. [How To Read and Set Environmental and Shell Variables](https://www.digitalocean.com/community/tutorials/how-to-read-and-set-environmental-and-shell-variables-on-a-linux-vps)
