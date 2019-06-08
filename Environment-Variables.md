@@ -55,6 +55,11 @@ To filter out shell functions the next command can be used:
 ```
 ## Setting Shell and Environmental Variables
 
+To make an environment variable create the shell variable and apply `export` command:
+```
+export <VAR>
+```
+
 ```
 ~$ MYVAR=8                //shell variable created
 ~$ printenv | grep MYVAR  //shell variable not printed
