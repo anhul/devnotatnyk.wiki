@@ -140,4 +140,18 @@ $ PATH=$PATH:~/app1
 ~$ printenv PATH
 /home/andriy/app2:/home/andriy/bin:/home/andriy/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/andriy/app1
 ```
+## Setting Environmental Variables at Login
+
+The bash shell reads different configuration files depending on how the session is started.
+
+One distinction between different sessions is whether the shell is being spawned as a **"login"** or **"non-login"** session.
+
+A session started as a **login** session will reads the first file that it can find out of `~/.bash_profile`, `~/.bash_login`, and `~/.profile` and does not read any further files.
+
+In contrast, a session defined as a **non-login** shell will read /etc/bash.bashrc and then the user-specific `~/.bashrc` file to build its environment.
+
+Fortunately, most Linux distributions configure the login configuration files to source the non-login configuration files. This means that you can define environmental variables that you want in both inside the non-login configuration files. They will then be read in both scenarios.
+
+We will usually be setting user-specific environmental variables, and we usually will want our settings to be available in both login and non-login shells. This means that the place to define these variables is in the **~/.bashrc** file.
+
 1. [How To Read and Set Environmental and Shell Variables](https://www.digitalocean.com/community/tutorials/how-to-read-and-set-environmental-and-shell-variables-on-a-linux-vps)
