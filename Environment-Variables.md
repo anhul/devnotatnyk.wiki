@@ -53,4 +53,27 @@ To filter out shell functions the next command can be used:
 ```
 (set -o posix; set)
 ```
+## Setting Shell and Environmental Variables
+
+```
+~$ MYVAR=8                //shell variable created
+~$ printenv | grep MYVAR  //shell variable not printed
+~$ set | grep MYVAR
+MYVAR=8
+~$ export MYVAR           //create environmental variable from shell variable
+~$ printenv | grep MYVAR  //variable is printed now
+MYVAR=8
+~$ set | grep MYVAR
+MYVAR=8
+~$ bash                   //start child bash session
+~$ printenv | grep MYVAR  //variable is visible in child bash session
+MYVAR=8
+~$ exit                   //back to the parent bash session
+exit
+~$ printenv | grep MYVAR
+MYVAR=8
+
+```
+
+
 1. [How To Read and Set Environmental and Shell Variables](https://www.digitalocean.com/community/tutorials/how-to-read-and-set-environmental-and-shell-variables-on-a-linux-vps)
