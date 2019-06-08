@@ -26,8 +26,8 @@ A Login shell is started after a successful login. Login shell is the first proc
 When Bash is invoked as a Login shell;
 - Login process calls `/etc/profile`
 - `/etc/profile` calls the scripts in `/etc/profile.d/`
-- Login process calls `~/.bash_profile`
-- `~/.bash_profile` calls `~/.bashrc`
+- Login process calls `~/.bash_profile` or `~/.profile` 
+- `~/.bash_profile` or or `~/.profile` calls `~/.bashrc`
 - `~/.bashrc` calls `/etc/bashrc`
 
 Examples when login shell is invoked:
@@ -91,3 +91,4 @@ bash my_script.sh
 ```
 ## References
 1. [Bash Scripting Tutorial for Beginners](https://linuxconfig.org/bash-scripting-tutorial-for-beginners)
+2. [Difference between Login shell and Non login shell](http://howtolamp.com/articles/difference-between-login-and-non-login-shell/)
