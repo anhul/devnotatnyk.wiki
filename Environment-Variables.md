@@ -59,7 +59,17 @@ To make an environment variable create the shell variable and apply `export` com
 ```
 export <VAR>
 ```
-
+One line command:
+```
+export <VAR>=<value>
+```
+e.g:
+```
+~$ export VAR1=/home/andriy/Documents
+~$ cd $VAR1
+~/Documents$
+```
+The next examples describes how to create environment variable and pass it to the child proceed and what happens when we back to the parent process.
 ```
 ~$ MYVAR=8                //shell variable created
 ~$ printenv | grep MYVAR  //shell variable not printed
@@ -83,6 +93,6 @@ exit
 MYVAR=8
 ~$ printenv | grep NEWVAR //variable is not visible from within the parent process
 ```
-> Note! Environmental variables are only passed to child processes. There isn't a built-in way of setting environmental variables of the parent shell. When we exit child process its environment is destroyed.
+> Note! Environmental variables are only passed to child processes. There isn't a built-in way of transferring environmental variables to the parent shell from the child one. When we exit child process its environment is destroyed.
 
 1. [How To Read and Set Environmental and Shell Variables](https://www.digitalocean.com/community/tutorials/how-to-read-and-set-environmental-and-shell-variables-on-a-linux-vps)
