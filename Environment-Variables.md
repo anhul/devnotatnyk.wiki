@@ -26,14 +26,14 @@ printenv
 OR
 env
 ```
-Specific environmental variable can be printed in the following way.
+Specific environmental variable can be printed in the following way:
 ```
 printenv <VAR>
 
 ~$ printenv HOME
 /home/andriy
 ```
-Using `echo` command
+Using `echo` command:
 ```
 echo $HOME
 ```
