@@ -119,7 +119,7 @@ unset <VAR>
 
 **HOME:** The current user's home directory.
 
-## Prepending and appending PATH variable
+## Prepending and appending PATH variables
 
 Appending `PATH` variable 
 ```
@@ -152,6 +152,6 @@ In contrast, a session defined as a **non-login** shell will read /etc/bash.bash
 
 Fortunately, most Linux distributions configure the login configuration files to source the non-login configuration files. This means that you can define environmental variables that you want in both inside the non-login configuration files. They will then be read in both scenarios.
 
-We will usually be setting user-specific environmental variables, and we usually will want our settings to be available in both login and non-login shells. This means that the place to define these variables is in the **~/.bashrc** file.
+We will usually be setting user-specific environmental variables, and we usually will want our settings to be available in both login and non-login shells. This means that the place to define these variables is in the `~/.bashrc` file.
 
 1. [How To Read and Set Environmental and Shell Variables](https://www.digitalocean.com/community/tutorials/how-to-read-and-set-environmental-and-shell-variables-on-a-linux-vps)
