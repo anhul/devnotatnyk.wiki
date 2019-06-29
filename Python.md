@@ -5,6 +5,7 @@
 - [Working with Python editors and IDEs](https://github.com/anhul/devnotatnyk/wiki/Working-with-Python-editors-and-IDEs)
 - [Comments and docstrings](https://github.com/anhul/devnotatnyk/wiki/Comments-and-docstrings)
 - [Basic types definition](https://github.com/anhul/devnotatnyk/wiki/Basic-types-definition)
+- [Dictionaries](https://github.com/anhul/devnotatnyk/wiki/Dictionaries)
 - [Strings](https://github.com/anhul/devnotatnyk/wiki/Strings)
 - Mutable vs Immutable and memory allocation
 - Build-in functions 
