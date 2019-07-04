@@ -73,3 +73,18 @@ or for better readability
 /usr/local/lib/python3.6/lib-dynload
 /usr/local/lib/python3.6/site-packages
 ```
+**sys.path[0]**
+
+`sys.path[0]` is the directory containing the script that was used to invoke the Python interpreter. If the script directory is not available (e.g. if the interpreter is invoked interactively or if the script is read from standard input), `sys.path[0]` is the empty string, which directs Python to search modules in the current directory first.
+
+E.g.: Python interpreter is invoked by the script in `/home/user/app1` folder
+```
+$ pwd
+/home/user/app1
+$ cat test.py 
+import sys
+print(sys.path)
+$ python3 test.py
+['/home/user/app1', '/usr/local/lib/python36.zip', '/usr/local/lib/python3.6', '/usr/local/lib/python3.6/lib-dynload', '/usr/local/lib/python3.6/site-packages']
+```
+**Environment variable PYTHONPATH**
