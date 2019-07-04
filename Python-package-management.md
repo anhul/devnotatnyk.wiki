@@ -109,4 +109,5 @@ To make `PYTHONPATH` permanent, set the variable in your shell's init file (usua
 ```
 export PYTHONPATH=$PYTHONPATH:~/Workspace
 ```
-
+## References
+1.[How does python find packages?](https://leemendelowitz.github.io/blog/how-does-python-find-packages.html)
