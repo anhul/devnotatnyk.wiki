@@ -85,7 +85,7 @@ or for better readability
 ```
 **sys.path[0]**
 
-`sys.path[0]` is the directory containing the script that was used to invoke the Python interpreter. If the script directory is not available (e.g. if the interpreter is invoked interactively or if the script is read from standard input), `sys.path[0]` is the empty string, which directs Python to search modules in the current directory first.
+`sys.path[0]` is the directory containing the s>cript that was used to invoke the Python interpreter. If the script directory is not available (e.g. if the interpreter is invoked interactively or if the script is read from standard input), `sys.path[0]` is the empty string, which directs Python to search modules in the current directory first.
 
 E.g.: Python interpreter is invoked by the script in `/home/user/app1` folder
 ```
@@ -117,5 +117,11 @@ To make `PYTHONPATH` permanent, set the variable in your shell's init file (usua
 ```
 export PYTHONPATH=$PYTHONPATH:~/Workspace
 ```
+
+**Modify sys.path during Python session**
+```
+sys.path.append("/some/path")
+```
+
 ## References
 1.[How does python find packages?](https://leemendelowitz.github.io/blog/how-does-python-find-packages.html)
