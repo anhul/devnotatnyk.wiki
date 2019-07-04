@@ -57,6 +57,14 @@ pip3 install -r requirements.txt
 
 ## Python modules location
 ### Where Python modules can be located.
+
+When you import a module, you usually can check the __file__ attribute of the module to see where the module is in your filesystem:
+```
+>>> import numpy
+>>> numpy.__file__
+'/usr/local/lib/python2.7/dist-packages/numpy/__init__.pyc'
+```
+
 ### How Python finds installed modules.
 
 Use `sys.path` to list directories where Python looks into to search for the modules or packages.
