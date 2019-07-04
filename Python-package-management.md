@@ -55,10 +55,12 @@ Install packages listed in the file.
 pip3 install -r requirements.txt
 ```
 
-## Python module location
+## Python modules location
 ### Where Python modules can be located.
 ### How Python finds installed modules.
+
 Use `sys.path` to list directories where Python looks into to search for the modules or packages.
+`sys.path` is populated using the current working directory (or directory containing the script that was used to invoke the Python interpreter), followed by directories listed in your `PYTHONPATH` environment variable, followed by installation-dependent default paths, which are controlled by the `site` module.
 ```
 >>> import sys
 >>> print(sys.path)
@@ -88,3 +90,18 @@ $ python3 test.py
 ['/home/user/app1', '/usr/local/lib/python36.zip', '/usr/local/lib/python3.6', '/usr/local/lib/python3.6/lib-dynload', '/usr/local/lib/python3.6/site-packages']
 ```
 **Environment variable PYTHONPATH**
+`PYTHONPATH` is an environment variable which you can set to add additional directories where python will look for modules and packages. 
+Directories set in `PYTHONPATH` are added to `sys.path0` just after `sys.path[0]`.
+```
+$ export PYTHONPATH=~/Dropbox
+$ PYTHONPATH=$PYTHONPATH:~/Workspace
+$ env | grep PYTHONPATH
+PYTHONPATH=/home/user/Dropbox:/home/user/Workspace
+$ python3
+Python 3.6.3 (default, Nov  8 2017, 00:22:02) 
+>>> import sys
+>>> sys.path
+['', '/home/user/Dropbox', '/home/user/Workspace', '/usr/local/lib/python36.zip', '/usr/local/lib/python3.6', '/usr/local/lib/python3.6/lib-dynload', '/usr/local/lib/python3.6/site-packages']
+>>> 
+
+```
