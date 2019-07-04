@@ -90,6 +90,7 @@ $ python3 test.py
 ['/home/user/app1', '/usr/local/lib/python36.zip', '/usr/local/lib/python3.6', '/usr/local/lib/python3.6/lib-dynload', '/usr/local/lib/python3.6/site-packages']
 ```
 **Environment variable PYTHONPATH**
+
 `PYTHONPATH` is an environment variable which you can set to add additional directories where python will look for modules and packages. 
 Directories set in `PYTHONPATH` are added to `sys.path0` just after `sys.path[0]`.
 ```
