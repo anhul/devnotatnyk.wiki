@@ -62,7 +62,7 @@ Use `sys.path` to list directories where Python looks into to search for the mod
 ```
 >>> import sys
 >>> print(sys.path)
-['', '/usr/local/lib/python36.zip', '/usr/local/lib/python3.6', '/usr/local/lib/python3.6/lib-dynload', '/home/andriy/.local/lib/python3.6/site-packages', '/usr/local/lib/python3.6/site-packages']
+['', '/usr/local/lib/python36.zip', '/usr/local/lib/python3.6', '/usr/local/lib/python3.6/lib-dynload', '/usr/local/lib/python3.6/site-packages']
 ```
 or for better readability
 ```
