@@ -92,7 +92,7 @@ $ python3 test.py
 **Environment variable PYTHONPATH**
 
 `PYTHONPATH` is an environment variable which you can set to add additional directories where python will look for modules and packages. 
-Directories set in `PYTHONPATH` are added to `sys.path0` just after `sys.path[0]`.
+Directories set in `PYTHONPATH` are added to `sys.path` just after `sys.path[0]`.
 ```
 $ export PYTHONPATH=~/Dropbox
 $ PYTHONPATH=$PYTHONPATH:~/Workspace
@@ -104,5 +104,9 @@ Python 3.6.3 (default, Nov  8 2017, 00:22:02)
 >>> sys.path
 ['', '/home/user/Dropbox', '/home/user/Workspace', '/usr/local/lib/python36.zip', '/usr/local/lib/python3.6', '/usr/local/lib/python3.6/lib-dynload', '/usr/local/lib/python3.6/site-packages']
 >>> 
-
 ```
+To make `PYTHONPATH` permanent, set the variable in your shell's init file (usually ~/.bashrc):
+```
+export PYTHONPATH=$PYTHONPATH:~/Workspace
+```
+
