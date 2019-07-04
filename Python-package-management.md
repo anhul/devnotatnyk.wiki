@@ -54,3 +54,23 @@ Install packages listed in the file.
 ```
 pip3 install -r requirements.txt
 ```
+
+## Python module location
+### Where Python modules can be located.
+### How Python finds installed modules.
+Use `sys.path` to list directories where Python looks into to search for the modules or packages.
+```
+>>> import sys
+>>> print(sys.path)
+['', '/usr/local/lib/python36.zip', '/usr/local/lib/python3.6', '/usr/local/lib/python3.6/lib-dynload', '/home/andriy/.local/lib/python3.6/site-packages', '/usr/local/lib/python3.6/site-packages']
+```
+or for better readability
+```
+>>> print("\n".join(sys.path))
+
+/usr/local/lib/python36.zip
+/usr/local/lib/python3.6
+/usr/local/lib/python3.6/lib-dynload
+/home/andriy/.local/lib/python3.6/site-packages
+/usr/local/lib/python3.6/site-packages
+```
