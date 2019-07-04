@@ -71,6 +71,5 @@ or for better readability
 /usr/local/lib/python36.zip
 /usr/local/lib/python3.6
 /usr/local/lib/python3.6/lib-dynload
-/home/andriy/.local/lib/python3.6/site-packages
 /usr/local/lib/python3.6/site-packages
 ```
