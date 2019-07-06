@@ -2,13 +2,13 @@ HTTP is a client-server application-level protocol. HTTP client and server commu
 
 An HTTP message consists of a request line, message header and an optional message body, separated by a blank line, as illustrated below:
 
-Request message example:
+**Request message example:**
 
-![Request message example](https://github.com/anhul/devnotatnyk/blob/master/python/wiki_images/http_URL_format.png)
+![Request message example](https://github.com/anhul/devnotatnyk/blob/master/python/wiki_images/HTTP_RequestMessageExample.png)
 
-Response message example:
+**Response message example:**
 
-![Response message example](https://github.com/anhul/devnotatnyk/blob/master/python/wiki_images/http_URL_format.png)
+![Response message example](https://github.com/anhul/devnotatnyk/blob/master/python/wiki_images/HTTP_ResponseMessageExample.png)
 
 ## General HTTP URL format.
 
