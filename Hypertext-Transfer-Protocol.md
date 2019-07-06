@@ -1,0 +1,1 @@
+General HTTP URL format.
