@@ -1,1 +1,1 @@
-Hypertext Transfer Protocol (HTTP)[https://github.com/anhul/devnotatnyk/wiki/Hypertext-Transfer-Protocol]
+[Hypertext Transfer Protocol (HTTP)](https://github.com/anhul/devnotatnyk/wiki/Hypertext-Transfer-Protocol)
