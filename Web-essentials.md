@@ -1,1 +1,1 @@
-HTTP
+Hypertext Transfer Protocol (HTTP)[]
