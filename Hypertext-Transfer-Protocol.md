@@ -1,4 +1,10 @@
-**General HTTP URL format.**
+HTTP is a client-server application-level protocol. HTTP client and server communicate by sending text messages. The client sends a request message to the server.  The server, in turn, returns a response message.
+
+An HTTP message consists of a request line, message header and an optional message body, separated by a blank line, as illustrated below:
+Request message example:
+Responce message example:
+
+## General HTTP URL format.
 
 ![multi line code example](https://github.com/anhul/devnotatnyk/blob/master/python/wiki_images/http_URL_format.png)
 
