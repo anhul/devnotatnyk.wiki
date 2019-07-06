@@ -20,3 +20,4 @@ An HTTP message consists of a request line, message header and an optional messa
 ## References
 1. [HTTP Basics](https://www.ntu.edu.sg/home/ehchua/programming/webprogramming/HTTP_Basics.html)
 2. [Hypertext Transfer Protocol (wiki)](https://en.wikipedia.org/wiki/Hypertext_Transfer_Protocol)
+3. [Basics of HTTP (mozilla.org)](https://developer.mozilla.org/en-US/docs/Web/HTTP/Basics_of_HTTP)
