@@ -27,6 +27,31 @@ or
 'The sum of 2 and 4 equals 6'
 ```
 ## Built-in String Methods
+### str.replace()
+Replaces a specified phrase with another specified phrase. Occurrences of the specified phrase will be replaced, if nothing else is specified.
+```python
+>>> s = "Str to test replace method"   
+>>> s.replace(" ", "-")
+#Replace first two occurences
+'Str-to-test-replace-method'
+>>> s.replace(" ", "-", 2)
+'Str-to-test replace method'
+#Remove spaces
+>> s.replace(" ", "")
+'Strtotestreplacemethod'
+#Empty string replacement
+>>> s = ""
+>>> s.replace("", "new string")
+'new string'
+#Intersection in the string
+>>> s = "bababababa"
+>>> s.replace("baba", "cccc")
+'ccccccccba'
+>>> s = "Str to test replace method\n"
+# New line character replacement
+>>> s.replace("\n", "")
+'Str to test replace method'
+```
 
 ## References
 1. [Strings and Character Data in Python](https://realpython.com/python-strings/)
