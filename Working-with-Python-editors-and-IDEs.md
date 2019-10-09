@@ -8,4 +8,7 @@ To exit shell type:
 ```
 >>>quit()
 ```
-
+## PyCharm installation
+```
+sudo snap install pycharm-community --classic
+```
