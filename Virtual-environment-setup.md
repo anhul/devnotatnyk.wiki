@@ -42,3 +42,16 @@ Activate virtual environment
 $ source activate
 (myvenv) <user>:~/Workspace/venv_proj/myvenv/bin$
 ```
+List preinstalled packages.
+```
+$ pip list --format=columns
+Package       Version
+------------- -------
+pip           9.0.1  
+pkg-resources 0.0.0  
+setuptools    39.0.1 
+```
+Deactivate virtual environment.
+```
+$deactivate
+```
