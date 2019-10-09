@@ -73,7 +73,7 @@ requests==2.22.0
 soupsieve==1.9.4
 urllib3==1.25.6
 ```
-You can then install all packages from the requirements.txt when setup new virtual environment.
+You can then install all packages from the `requirements.txt` when setup new virtual environment.
 ```
 $ pip3.7 install -r requirements.txt
 ```
