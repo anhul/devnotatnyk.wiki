@@ -1,8 +1,6 @@
 - [Environment setup for Python development](#environment-setup-for-python-development)
-  - [Code editors and IDEs](#code-editors-and-ides)
+- [Python package management](https://github.com/anhul/devnotatnyk/wiki/Python-package-management)
+- [Tools for Python code quality](https://github.com/anhul/devnotatnyk/wiki/Tools-for-Python-code-quality)
+- [Working with Python editors and IDEs](https://github.com/anhul/devnotatnyk/wiki/Working-with-Python-editors-and-IDEs)
 
-## PyCharm installation
-```
-sudo snap install pycharm-community --classic
-```
 
