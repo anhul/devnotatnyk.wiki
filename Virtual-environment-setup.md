@@ -59,3 +59,17 @@ Install required packages.
 ```
 $pip3.7 install requests
 ```
+Create `requirements.txt` file.
+```
+$ pip3 freeze > requirements.txt
+$ cat requirements.txt 
+beautifulsoup4==4.8.1
+bs4==0.0.1
+certifi==2019.9.11
+chardet==3.0.4
+idna==2.8
+pkg-resources==0.0.0
+requests==2.22.0
+soupsieve==1.9.4
+urllib3==1.25.6
+```
