@@ -55,3 +55,7 @@ Deactivate virtual environment.
 ```
 $deactivate
 ```
+Install required packages.
+```
+$pip3.7 install requests
+```
