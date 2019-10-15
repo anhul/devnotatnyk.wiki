@@ -3,6 +3,8 @@ A string giving the absolute path of the executable binary for the Python interp
 ```python
 >>> sys.executable
 'C:\\Users\\<user>\\AppData\\Local\\Programs\\Python\\Python37\\pythonw.exe'
+>>> sys.executable
+'/usr/bin/python'
 ```
 ### sys.platform
 This string contains a platform identifier that can be used to append platform-specific components to `sys.path`, for instance.
