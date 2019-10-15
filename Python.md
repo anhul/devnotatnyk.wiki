@@ -13,6 +13,7 @@
 - [Style Guide for Python Code](https://github.com/anhul/devnotatnyk/wiki/Style-Guide-for-Python-Code)
 - [Web scraping in Python](https://github.com/anhul/devnotatnyk/wiki/Web-scraping-in-Python)
 - [System modules](https://github.com/anhul/devnotatnyk/wiki/System-modules)
+- [module sys](https://github.com/anhul/devnotatnyk/wiki/module-sys)
 
 
 
