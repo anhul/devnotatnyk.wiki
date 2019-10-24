@@ -22,7 +22,7 @@ Lists only hidden files in a folder
 ```
 ls -ld .?*
 ```
-## Check os version in Linux
+## Check OS version in Linux
 
 ```
 $ cat /etc/os-release
