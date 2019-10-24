@@ -60,3 +60,9 @@ Print Linux kernel version
 $ uname -r
 4.4.121-92.85.1.15720.0.PTF.1089066-default
 ```
+## Handling processes.
+Print PID of the current shell.
+```
+$ echo $$
+28508
+```
