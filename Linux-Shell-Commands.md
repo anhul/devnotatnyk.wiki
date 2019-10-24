@@ -138,6 +138,21 @@ Send SIGTERM signal to the process using signal number.
 ```
 $ kill -15 25449
 ```
+## Working with users and groups
+Getting current user.
+```
+$ whoami
+username
+```
+$ echo $USER
+```
+```
+$ who
+```
+```
+$ w
+```
+
 ## References
 1. [ps command in Linux with Examples](https://www.geeksforgeeks.org/ps-command-in-linux-with-examples/)
 2. [Linux Programmer's Manual SIGNAL(7)](http://man7.org/linux/man-pages/man7/signal.7.html)
