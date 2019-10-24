@@ -144,6 +144,7 @@ Getting current user.
 $ whoami
 username
 ```
+```
 $ echo $USER
 ```
 ```
