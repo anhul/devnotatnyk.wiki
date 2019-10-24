@@ -61,8 +61,52 @@ $ uname -r
 4.4.121-92.85.1.15720.0.PTF.1089066-default
 ```
 ## Handling processes.
-Print PID of the current shell.
+Show PID of the current shell.
 ```
 $ echo $$
 28508
+```
+Show the processes for the current shell. 
+```
+$ ps
+  PID TTY          TIME CMD
+  975 pts/4    00:00:00 bash
+ 7534 pts/4    00:00:00 ps
+```
+**PID** – the unique process ID
+
+**TTY**– terminal type that the user is logged into.
+
+**TIME**– amount of CPU in minutes and seconds that the process has been running.
+
+**CMD**– name of the command that launched the process.
+
+Show the processes for the user.
+```
+$ ps -u <user>
+  PID TTY          TIME CMD
+12095 ?        00:00:00 sshd
+12165 pts/2    00:00:00 bash
+16811 pts/4    00:00:00 top
+19556 pts/2    00:00:00 ps
+```
+Root user
+```
+ps -u root
+```
+Show details for the process identified by a certain PID.
+```
+$ ps 16811
+  PID TTY      STAT   TIME COMMAND
+16811 pts/4    S+     0:00 top
+```
+```
+$ ps -p 16811
+  PID TTY          TIME CMD
+16811 pts/4    00:00:00 top
+```
+```
+$ ps --pid=16811
+  PID TTY          TIME CMD
+16811 pts/4    00:00:00 top
 ```
