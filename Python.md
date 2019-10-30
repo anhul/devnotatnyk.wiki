@@ -14,6 +14,7 @@
 - [Web scraping in Python](https://github.com/anhul/devnotatnyk/wiki/Web-scraping-in-Python)
 - [System modules](https://github.com/anhul/devnotatnyk/wiki/System-modules)
 - [module sys](https://github.com/anhul/devnotatnyk/wiki/module-sys)
+- [Logging in Python](https://github.com/anhul/devnotatnyk/wiki/Logging-in-python)
 
 
 
