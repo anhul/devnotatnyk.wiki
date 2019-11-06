@@ -60,6 +60,10 @@ The other way is to clone the existing git project.
 ```
 git clone https://github.com/anhul/devnotatnyk.wiki.git
 ```
+Clone project, but change the project folder
+```
+git clone https://github.com/anhul/devnotatnyk.wiki.git <new_folder>
+```
 ## Git basics
 ### Recording changes to repository
 ```
