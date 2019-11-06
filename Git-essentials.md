@@ -83,12 +83,13 @@ git diff --staged
 ```
 Shows changes between what is in the staging area and in the last commit.
 ```
-```
 git diff HEAD^ HEAD main.py
 git diff HEAD^..HEAD main.py
 git diff HEAD~1 HEAD main.py
 ```
 Show difference for a file "main.py" between now and one commit back.
+
+```
 git commit
 ```
 Commits changes in the staging area. The changes in the working tree are not affected.
