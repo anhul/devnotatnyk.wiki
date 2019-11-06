@@ -121,6 +121,17 @@ Lists the commits and shows the difference (the patch output) introduced in each
 git log --pretty=oneline
 ```
 Prints each commit information on a single line.
+```
+git log <remote>/<branch>
+e.g.:
+git log origin/master
+```
+Show the commit history on the remote branch.
+```
+git log HEAD..<remote>/<branch>
+```
+Show you the commits that are in the remote branch, but not in your current branch (`HEAD`).
+
 ### Undoing things
 ```
 git commit --amend
