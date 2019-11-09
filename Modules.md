@@ -36,6 +36,7 @@ import os
 print("__file__ = " + __file__)
 # Print current working directory
 print("cwd = " + os.getcwd())
+# Extract filename from the filepath
 print("basename = " + os.path.basename(__file__))
 ```
 ```python
