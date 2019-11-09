@@ -29,6 +29,31 @@ if __name__ == '__main__':
 
 **`__file__`**
 
+It is the pathname of the file from which the module was loaded, if it was loaded from a file. The `__file__` attribute may be missing for certain types of modules, such as C modules that are statically linked into the interpreter; for extension modules loaded dynamically from a shared library, it is the pathname of the shared library file.
+```python
+# module1.py
+import os
+print(__file__)
+# Print current working directory
+print(os.getcwd())
+```
+```python
+# module2.py
+import module1
+```
+Run `module1.py` as a script. Then the __file__ variable will contain the filepath relative to the current working directory.
+```
+python module1.py
+module1.py
+/home/<user>/Workspace
+```
+Import `module1.py` from the `module2.py`. Then the __file__ variable will contain the absolute file path.
+```
+$ python module2.py
+/home/<user>/Workspace/module1.py
+/home/<user>/Workspace
+```
+
 **`__dict__`**
 
 ## References
