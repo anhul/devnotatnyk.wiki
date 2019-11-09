@@ -4,6 +4,7 @@
 - [Basic types definition](https://github.com/anhul/devnotatnyk/wiki/Basic-types-definition)
 - [Dictionaries](https://github.com/anhul/devnotatnyk/wiki/Dictionaries)
 - [Strings](https://github.com/anhul/devnotatnyk/wiki/Strings)
+- [Modules](https://github.com/anhul/devnotatnyk/wiki/Modules)
 - Mutable vs Immutable and memory allocation
 - Build-in functions 
 - [Regular Expressions](https://github.com/anhul/devnotatnyk/wiki/Regular-Expressions)
