@@ -30,3 +30,7 @@ if __name__ == '__main__':
 **`__file__`**
 
 **`__dict__`**
+
+## References
+1. [Data model](https://docs.python.org/3/reference/datamodel.html#index-43)
+2. [The import system](https://docs.python.org/3/reference/import.html#__name__)
