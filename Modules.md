@@ -58,7 +58,7 @@ cwd = /home/<user>/Workspace
 basename = module1.py
 ```
 
-**`__dict__`**
+**`module.__dict__`**
 
 Special read-only attribute. It is the module’s namespace as a dictionary object.
 ```python
