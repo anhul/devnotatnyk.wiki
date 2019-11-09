@@ -33,9 +33,10 @@ It is the pathname of the file from which the module was loaded, if it was loade
 ```python
 # module1.py
 import os
-print(__file__)
+print("__file__ = " + __file__)
 # Print current working directory
-print(os.getcwd())
+print("cwd = " + os.getcwd())
+print("basename = " + os.path.basename(__file__))
 ```
 ```python
 # module2.py
@@ -44,14 +45,16 @@ import module1
 Run `module1.py` as a script. Then the `__file__` variable will contain the filepath relative to the current working directory.
 ```
 python module1.py
-module1.py
-/home/<user>/Workspace
+__file__ = module1.py
+cwd = /home/<user>/Workspace
+basename = module1.py
 ```
 Import `module1.py` from the `module2.py`. Then the `__file__` variable will contain the absolute file path.
 ```
 $ python module2.py
-/home/<user>/Workspace/module1.py
-/home/<user>/Workspace
+__file__ = /home/<user>/Workspace/module1.py
+cwd = /home/<user>/Workspace
+basename = module1.py
 ```
 
 **`__dict__`**
