@@ -41,13 +41,13 @@ print(os.getcwd())
 # module2.py
 import module1
 ```
-Run `module1.py` as a script. Then the __file__ variable will contain the filepath relative to the current working directory.
+Run `module1.py` as a script. Then the `__file__` variable will contain the filepath relative to the current working directory.
 ```
 python module1.py
 module1.py
 /home/<user>/Workspace
 ```
-Import `module1.py` from the `module2.py`. Then the __file__ variable will contain the absolute file path.
+Import `module1.py` from the `module2.py`. Then the `__file__` variable will contain the absolute file path.
 ```
 $ python module2.py
 /home/<user>/Workspace/module1.py
