@@ -60,6 +60,27 @@ basename = module1.py
 
 **`__dict__`**
 
+Special read-only attribute. It is the module’s namespace as a dictionary object.
+```python
+# module1.py
+x = 2
+l = ["a", "b"]
+```
+```python
+# module2.py
+import module1
+print("module1.x = {}".format(module1.__dict__["x"]))
+print("module1.l = {}".format(module1.__dict__["l"]))
+print("module1.__name__ = {}".format(module1.__dict__["__name__"]))
+```
+Import `module1.py` from the `module2.py`.
+```
+$ python module2.py
+module1.x = 2
+module1.l = ['a', 'b']
+module1.__name__ = module1
+```
+
 ## References
 1. [Data model](https://docs.python.org/3/reference/datamodel.html#index-43)
 2. [The import system](https://docs.python.org/3/reference/import.html#__name__)
