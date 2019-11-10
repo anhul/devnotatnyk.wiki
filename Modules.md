@@ -80,6 +80,24 @@ module1.x = 2
 module1.l = ['a', 'b']
 module1.__name__ = module1
 ```
+## Getting project structure root directory using `__file__`.
+
+```
+ROOT_DIR = os.path.dirname(os.path.abspath(__file__)) # This is your Project Root
+```
+or 
+
+```
+ROOT_DIR = os.path.dirname(os.path.realpath(__file__)) # This is your Project Root
+```
+or
+```
+from pathlib import Path
+
+def get_project_root() -> Path:
+    """Returns project root folder."""
+    return Path(__file__).parent.parent
+```
 
 ## References
 1. [Data model](https://docs.python.org/3/reference/datamodel.html#index-43)
