@@ -17,6 +17,7 @@
 - [module sys](https://github.com/anhul/devnotatnyk/wiki/module-sys)
 - [Logging in Python](https://github.com/anhul/devnotatnyk/wiki/Logging-in-python)
 - [module pandas](https://github.com/anhul/devnotatnyk/wiki/module-pandas)
+- [Python memory management](https://github.com/anhul/devnotatnyk/wiki/Python-memory-management)
 
 
 
