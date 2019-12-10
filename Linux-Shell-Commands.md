@@ -111,6 +111,11 @@ $ ps --pid=16811
   PID TTY          TIME CMD
 16811 pts/4    00:00:00 top
 ```
+Show process exit code.
+```
+$ echo $?
+1
+```
 ### Terminating processes
 kill command in Linux (located in /bin/kill), is a built-in command which is used to terminate processes manually. kill command sends a signal to a process which terminates the process. If the user doesn’t specify any signal which is to be sent along with kill command then default TERM signal is sent that terminates the process.
 ```
