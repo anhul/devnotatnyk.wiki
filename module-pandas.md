@@ -110,5 +110,5 @@ df.replace({"Name": dic}, inplace=True)
 ```
 
 ## References
-1.[Pandas DataFrame(geeksforgeeks.org)](https://www.geeksforgeeks.org/python-pandas-dataframe/)
-2[Pandas Tutorials(w3resource.com)](https://www.w3resource.com/pandas/index.php)
+1. [Pandas DataFrame(geeksforgeeks.org)](https://www.geeksforgeeks.org/python-pandas-dataframe/)
+2. [Pandas Tutorials(w3resource.com)](https://www.w3resource.com/pandas/index.php)
