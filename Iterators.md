@@ -43,7 +43,7 @@ n: <class '__main__.NaturalNumber'> 21097808
 n_iter: <class '__main__.NaturalNumber'> 21097808
 ```
 For loop makes an object as an iterator by applying `__iter__()` first and then gets values by `__next__()`.
-When for loop catches `StopIteration exception`, its execution is stopped.
+When for loop catches `StopIteration` exception, its execution is stopped.
 ```Python
 n = NaturalNumber(3)
 for i in n:
@@ -54,4 +54,18 @@ Output
 Next: 1
 Next: 2
 Next: 3
+```
+Traverse trough object values using `next()` method. `StopIteration` is raised when trying to move over the last value.
+```Python
+n = NaturalNumber(3)
+next(n)
+next(n)
+next(n)
+next(n)
+```
+Output
+```
+File "<path>/iterator_test.py", line 19, in __next__
+    raise StopIteration
+StopIteration
 ```
