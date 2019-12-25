@@ -37,7 +37,21 @@ print("n:", type(n), id(n))
 n_iter = iter(n)
 print("n_iter:", type(n_iter), id(n_iter))
 ```
+Output
 ```
 n: <class '__main__.NaturalNumber'> 21097808
 n_iter: <class '__main__.NaturalNumber'> 21097808
+```
+For loop makes an object as an iterator by applying `__iter__()` first and then gets values by `__next__()`.
+When for loop catches `StopIteration exception`, its execution is stopped.
+```Python
+n = NaturalNumber(3)
+for i in n:
+    print("Next:",i)
+```
+Output
+```
+Next: 1
+Next: 2
+Next: 3
 ```
