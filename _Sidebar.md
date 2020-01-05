@@ -3,3 +3,6 @@
   * [Python](https://github.com/anhul/devnotatnyk/wiki/Python)
   * [Shell](https://github.com/anhul/devnotatnyk/wiki/Shell)
   * [Markdown](https://github.com/anhul/devnotatnyk/wiki/Markdown)
+  * [Linux](https://github.com/anhul/devnotatnyk/wiki/Linux) 
+  * [Web essentials](https://github.com/anhul/devnotatnyk/wiki/Web-essentials)
+  * [Useful Resources](https://github.com/anhul/devnotatnyk/wiki/Useful-Resources) 
