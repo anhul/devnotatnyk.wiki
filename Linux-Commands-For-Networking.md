@@ -1,7 +1,7 @@
 ## ifconfig
 `ifconfig` stands for "interface configuration." It is used to view and change the configuration of the network interfaces on your system.
 
-Show all enabled (up) network interfaces
+Show all enabled (UP) network interfaces
 ```
 $ ifconfig
 ```
@@ -36,3 +36,37 @@ wlp2s0: flags=4163<UP,BROADCAST,RUNNING,MULTICAST>  mtu 1500
 **wlp2s0:** first wireless ethernet interface, it is enabled `UP` and is `RUNNING`, supports `BROADCAST` and `MULTICAST`, physical MAC address of the wireless network adapter is `84:ef:19:d7:8a:78`, IPv4 address assigned for this IP device in local private network is `10.0.0.104`, IPv6 address is `fe80::1b2e:d8d5:8da6`.
 
 **lo:** `LOOPBACK` interface, this is a special network interface that the system uses to communicate with itself. IP address `127.0.0.1` is assigned to it, which is known as a `localhost` IP. Can be used to access in web browser the Web server or Jenkins application which are installed on the local machine. 
+
+Disable network interface
+```
+sudo ifconfig <interface> down
+```
+```
+$ sudo ifconfig enp1s0 down
+[sudo] password:
+$ ifconfig enp1s0
+enp1s0: flags=4098<BROADCAST,MULTICAST>  mtu 1500
+        ether c8:5b:76:6e:d0:e4  txqueuelen 1000  (Ethernet)
+        RX packets 0  bytes 0 (0.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 0  bytes 0 (0.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+```
+Enable network interface
+```
+sudo ifconfig <interface> up
+```
+```
+$ sudo ifconfig enp1s0 up
+andriy@andriy-Lenovo-ideapad-510-15IKB:~$ ifconfig enp1s0
+enp1s0: flags=4099<UP,BROADCAST,MULTICAST>  mtu 1500
+        ether c8:5b:76:6e:d0:e4  txqueuelen 1000  (Ethernet)
+        RX packets 0  bytes 0 (0.0 B)
+        RX errors 0  dropped 0  overruns 0  frame 0
+        TX packets 0  bytes 0 (0.0 B)
+        TX errors 0  dropped 0 overruns 0  carrier 0  collisions 0
+```
+Show all interfaces, enabled and disabled
+```
+ifconfig -a
+```
