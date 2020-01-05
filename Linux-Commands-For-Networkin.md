@@ -70,3 +70,5 @@ Show all interfaces, enabled and disabled
 ```
 ifconfig -a
 ```
+## References
+1. [Linux ifconfig command](https://www.computerhope.com/unix/uifconfi.htm)
