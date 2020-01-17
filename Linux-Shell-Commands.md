@@ -111,9 +111,8 @@ Show process exit code.
 $ echo $?
 1
 ```
-Show all processes on the system (-e) with additional information (-f)
+Show all processes on the system (`-e`) with additional information (`-f`)
 ```
-$ ps -ef
 $ ps -ef
 UID        PID  PPID  C STIME TTY          TIME CMD
 root         1     0  0 січ17 ?     00:00:04 /sbin/init splash
@@ -124,6 +123,13 @@ root         4     2  0 січ17 ?     00:00:00 [kworker/0:0H]
 **PPID** – parent process ID.
 
 **STIME** – process start time.
+
+Filter process using grep and keyword 'top', but exclude the grep itself (`-v`) from the filtered result
+```
+$ ps -ef | grep top | grep -v grep
+<user>    2146  1650  0 00:00 tty2  00:00:09 nautilus-desktop
+<user>    4568  4323  0 00:13 pts/0    00:00:00 top
+```
 
 ### Terminating processes
 kill command in Linux (located in /bin/kill), is a built-in command which is used to terminate processes manually. kill command sends a signal to a process which terminates the process. If the user doesn’t specify any signal which is to be sent along with kill command then default TERM signal is sent that terminates the process.
