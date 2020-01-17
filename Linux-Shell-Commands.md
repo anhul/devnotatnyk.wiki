@@ -76,11 +76,11 @@ $ ps
 ```
 **PID** – the unique process ID
 
-**TTY**– terminal type that the user is logged into.
+**TTY** – terminal type that the user is logged into.
 
-**TIME**– amount of CPU in minutes and seconds that the process has been running.
+**TIME** – amount of CPU in minutes and seconds that the process has been running.
 
-**CMD**– name of the command that launched the process.
+**CMD** – name of the command that launched the process.
 
 Show the processes for the user.
 ```
@@ -106,16 +106,25 @@ $ ps -p 16811
   PID TTY          TIME CMD
 16811 pts/4    00:00:00 top
 ```
-```
-$ ps --pid=16811
-  PID TTY          TIME CMD
-16811 pts/4    00:00:00 top
-```
 Show process exit code.
 ```
 $ echo $?
 1
 ```
+Show all processes on the system (-e) with additional information (-f)
+```
+$ ps -ef
+$ ps -ef
+UID        PID  PPID  C STIME TTY          TIME CMD
+root         1     0  0 січ17 ?     00:00:04 /sbin/init splash
+root         2     0  0 січ17 ?     00:00:00 [kthreadd]
+root         4     2  0 січ17 ?     00:00:00 [kworker/0:0H]
+...
+```
+**PPID** – parent process ID.
+
+**STIME** – process start time.
+
 ### Terminating processes
 kill command in Linux (located in /bin/kill), is a built-in command which is used to terminate processes manually. kill command sends a signal to a process which terminates the process. If the user doesn’t specify any signal which is to be sent along with kill command then default TERM signal is sent that terminates the process.
 ```
