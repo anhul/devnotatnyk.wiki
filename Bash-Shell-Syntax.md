@@ -30,6 +30,53 @@ echo $UPPER
 echo $_underscr
 ```
 >Note! No whitespace is allowed between the variable name, the equals sign, and the value
+
+## Command substitution
+Command output can be assigned to a variable
+```bash
+$ ps -ef | grep crypto | grep -v grep
+root        44     2  0 22:12 ?        00:00:00 [crypto]
+
+$ line=$(ps -ef | grep crypto | grep -v grep)
+
+$ echo $line
+root 44 2 0 22:12 ? 00:00:00 [crypto]
+```
+
+## Arrays
+Indexed array definition
+```bash
+# define array
+$ numbers=(2 23 12)
+# print all elements of the array
+$ echo ${numbers[@]}
+2 23 12
+# print array length
+$ echo ${#numbers[@]}
+3
+# print array element
+$ echo ${numbers[0]}
+2
+$ echo ${numbers[2]}
+12
+# print not defined array element
+$ echo ${numbers[3]}
+
+```
+Create array from the string separated by the spaces
+```bash
+$ line=$(ps -ef | grep crypto | grep -v grep)
+$ echo $line
+root 44 2 0 22:12 ? 00:00:00 [crypto]
+#create array from the line separated by spaces
+$ params=($line)
+$ echo ${params[@]}
+root 44 2 0 22:12 ? 00:00:00 [crypto]
+$ pid=${params[1]}
+$ echo $pid
+44
+```
+
 ## Difference between single and double quotes in Bash
 
 **Single Quotes**
@@ -45,3 +92,4 @@ Enclosing characters in double quotes `""` preserves the literal value of all ch
 2. [Bash Scripting Tutorial for Beginners](https://linuxconfig.org/bash-scripting-tutorial-for-beginners)
 3. [Bash Reference Manual](https://www.gnu.org/software/bash/manual/html_node/index.html#SEC_Contents)
 4. [Bash shell scripting](https://devhints.io/bash)
+5. [How to use arrays in bash script](https://linuxconfig.org/how-to-use-arrays-in-bash-script)
