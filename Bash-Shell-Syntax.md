@@ -44,3 +44,4 @@ Enclosing characters in double quotes `""` preserves the literal value of all ch
 1. [Bash variables and command substitution](http://www.compciv.org/topics/bash/variables-and-substitution/)
 2. [Bash Scripting Tutorial for Beginners](https://linuxconfig.org/bash-scripting-tutorial-for-beginners)
 3. [Bash Reference Manual](https://www.gnu.org/software/bash/manual/html_node/index.html#SEC_Contents)
+4. [Bash shell scripting](https://devhints.io/bash)
