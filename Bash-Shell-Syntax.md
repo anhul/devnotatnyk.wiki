@@ -77,6 +77,14 @@ $ echo $pid
 44
 ```
 
+## Useful functions
+### Random integer generation
+
+Generate a random number between 1 and 10
+```
+echo $((1 + RANDOM % 10))
+```
+
 ## Difference between single and double quotes in Bash
 
 **Single Quotes**
