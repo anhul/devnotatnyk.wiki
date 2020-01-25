@@ -33,3 +33,4 @@ $ hostname -I
 
 ## References
 1. [Port Forwarding for SSH & HTTP on VirtualBox](https://medium.com/platform-engineer/port-forwarding-for-ssh-http-on-virtualbox-459277a888be)
+2. [How to Enable OpenSSH Server in Windows 10](https://winaero.com/blog/enable-openssh-server-windows-10/)
