@@ -70,5 +70,11 @@ Show all interfaces, enabled and disabled
 ```
 ifconfig -a
 ```
+## hostname
+Show ip address of the host
+```
+hostname -I
+10.0.2.15
+```
 ## References
 1. [Linux ifconfig command](https://www.computerhope.com/unix/uifconfi.htm)
