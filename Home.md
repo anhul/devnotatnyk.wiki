@@ -15,3 +15,5 @@
 * [Web essentials](https://github.com/anhul/devnotatnyk/wiki/Web-essentials)
  
 * [Virtualization](https://github.com/anhul/devnotatnyk/wiki/Virtualization)
+
+* [DevOps](https://github.com/anhul/devnotatnyk/wiki/DevOps)
