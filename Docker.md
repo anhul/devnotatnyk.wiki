@@ -18,6 +18,15 @@ Run docker simple container `tutum/hello-world` which lunch web-server on port 8
 docker run -p 3000:80 tutum/hello-world
 docker run -d -p 3000:80 tutum/hello-world
 ```
+Kill the container using its id.
+```
+$ docker ps
+CONTAINER ID        IMAGE               COMMAND                  CREATED             STATUS              PORTS                  NAMES
+392e1f597bbe        tutum/hello-world   "/bin/sh -c 'php-fpm…"   4 minutes ago       Up 4 minutes        0.0.0.0:3000->80/tcp   recursing_joliot
+$ docker kill 392e1f597bbe
+392e1f597bbe
+
+```
 
 ## References
 1. [How To Install and Use Docker on Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04)
