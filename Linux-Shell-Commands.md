@@ -22,6 +22,11 @@ Lists only hidden files in a folder
 ```
 ls -ld .?*
 ```
+## Disk space and folder/file size
+Show disk space
+```
+$ df -h 
+```
 ## Check OS version in Linux
 
 ```
