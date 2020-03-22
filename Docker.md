@@ -31,3 +31,4 @@ $ docker kill 392e1f597bbe
 ## References
 1. [How To Install and Use Docker on Ubuntu 18.04](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-18-04)
 2. [Introduction to Microservices, Docker, and Kubernetes](https://www.youtube.com/watch?v=1xo-0gCVhTU)
+3. [Docker default and custome bridge network](https://www.youtube.com/watch?v=Tx12haz-4VA)
