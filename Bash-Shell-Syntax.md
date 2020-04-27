@@ -101,3 +101,4 @@ Enclosing characters in double quotes `""` preserves the literal value of all ch
 3. [Bash Reference Manual](https://www.gnu.org/software/bash/manual/html_node/index.html#SEC_Contents)
 4. [Bash shell scripting](https://devhints.io/bash)
 5. [How to use arrays in bash script](https://linuxconfig.org/how-to-use-arrays-in-bash-script)
+6. [Google's shell style guide](https://google.github.io/styleguide/shellguide.html#s7-naming-conventions)
