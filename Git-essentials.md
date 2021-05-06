@@ -50,6 +50,13 @@ Set the editor for typing the commit message.
 ```
 git config --global core.editor <editor>
 ```
+Reset specific configs.
+```
+git config --global --unset user.name
+git config --global --unset user.email
+```
+
+
 ## Git project creation
 Create a new folder where the project will be located.
 Initialize git in the folder. All subfolders and files will be under source control now. `.git ` folder will be generated.
@@ -65,7 +72,7 @@ Clone project, but change the project folder
 git clone https://github.com/anhul/devnotatnyk.wiki.git <new_folder>
 ```
 ## Git basics
-### Recording changes to repository
+### Recording changes to the repository
 ```
 git status
 ```
