@@ -21,3 +21,8 @@ Ping hosts from the specified group, set the password as an extra parameter
 ```
 ansible ubuntu -m ping -i hosts.yaml -e ansible_password=*****
 ```
+## Running playbooks
+Playbook syntax check
+```
+ansible-playbook --syntax-check Jenkins_agents.yaml -i inventories/local/
+```
