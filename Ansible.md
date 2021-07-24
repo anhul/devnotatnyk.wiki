@@ -8,3 +8,7 @@ List hosts for a specific group (ubuntu) defined in the inventory file
 ```
 ansible ubuntu --list-hosts -i hosts.yaml
 ```
+Ping hosts from a specified group
+```
+ansible ubuntu -m ping -i hosts.yaml
+```
