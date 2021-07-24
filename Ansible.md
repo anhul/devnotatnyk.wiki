@@ -1,4 +1,9 @@
 ## Ansible setup
+## Roles creation
+Generate role file/folder structure
+```
+ansible-galaxy init java
+```
 ## Ansible commands
 List hosts for all host groups defined in the inventory file
 ```
