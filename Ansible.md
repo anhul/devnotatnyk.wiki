@@ -1,6 +1,10 @@
 ## Ansible setup
 ## Ansible commands
-List hosts from the inventory file
+List hosts for all host groups defined in the inventory file
 ```
 ansible all --list-hosts -i hosts.yaml
+```
+List hosts for a specific group (ubuntu) defined in the inventory file
+```
+ansible ubuntu --list-hosts -i hosts.yaml
 ```
