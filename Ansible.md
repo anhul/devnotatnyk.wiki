@@ -8,7 +8,11 @@ List hosts for a specific group (ubuntu) defined in the inventory file
 ```
 ansible ubuntu --list-hosts -i hosts.yaml
 ```
-Ping hosts from a specified group
+Ping hosts from the specified group
 ```
 ansible ubuntu -m ping -i hosts.yaml
+```
+Ping hosts from the specified group, set the password as an extra parameter
+```
+ansible ubuntu -m ping -i hosts.yaml -e ansible_password=*****
 ```
