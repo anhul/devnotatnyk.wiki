@@ -26,7 +26,7 @@ Playbook syntax check
 ```
 ansible-playbook --syntax-check Jenkins_agents.yaml -i inventories/local/
 ```
-Run playbook and ask for ssh connection password (-k) and 'become'/sudo password (-K)
+Run playbook and ask for ssh connection password (-k, --ask-pass) and become/sudo password (-K, --ask-become-pass)
 ```
 ansible-playbook Jenkins_agents.yaml -i inventories/local/ -kK
 ```
