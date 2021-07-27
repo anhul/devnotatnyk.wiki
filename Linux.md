@@ -3,3 +3,4 @@
 - [Linux Shell Scripting](https://github.com/anhul/devnotatnyk/wiki/Linux-Shell-Scripting)
 - [Bash Shell Syntax](https://github.com/anhul/devnotatnyk/wiki/Bash-Shell-Syntax)
 - [Environment Variables](https://github.com/anhul/devnotatnyk/wiki/Environment-Variables)
+- [Files in /etc directory](https://github.com/anhul/devnotatnyk/wiki/Files-in--etc-directory)
