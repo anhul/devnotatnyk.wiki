@@ -39,3 +39,7 @@ Run playbook and ask for ssh connection password (-k, --ask-pass) and become/sud
 ```
 ansible-playbook Jenkins_agents.yaml -i inventories/local/ -kK
 ```
+Run playbook in check mode
+```
+ansible-playbook Jenkins_agents.yaml -i inventories/aws --check
+```
