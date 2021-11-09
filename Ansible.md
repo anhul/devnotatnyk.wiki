@@ -18,6 +18,10 @@ Ping hosts from the specified group
 ```
 ansible ubuntu -m ping -i hosts.yaml
 ```
+Ping hosts from the specified group, use private key file for authentication
+```
+ansible ubuntu -m ping -i hosts.yaml -e ansible_ssh_private_key_file=<key_path>
+```
 Ping hosts from the specified group, set the password as an extra parameter
 ```
 ansible ubuntu -m ping -i hosts.yaml -e ansible_password=*****
