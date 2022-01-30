@@ -1,1 +1,1 @@
-* [PostgreSQL] ()
+* [PostgreSQL](https://github.com/anhul/devnotatnyk/wiki/PostgreSQL)
