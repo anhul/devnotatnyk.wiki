@@ -3,7 +3,8 @@
 * [Git essentials](https://github.com/anhul/devnotatnyk/wiki/Git-essentials)
 
 * [Python](https://github.com/anhul/devnotatnyk/wiki/Python)
-* [Databases] ()
+
+* [Databases] (https://github.com/anhul/devnotatnyk/wiki/Databases)
 
 * [Shell](https://github.com/anhul/devnotatnyk/wiki/Shell)
 
