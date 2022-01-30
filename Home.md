@@ -4,7 +4,7 @@
 
 * [Python](https://github.com/anhul/devnotatnyk/wiki/Python)
 
-* [Databases] (https://github.com/anhul/devnotatnyk/wiki/Databases)
+* [Databases](https://github.com/anhul/devnotatnyk/wiki/Databases)
 
 * [Shell](https://github.com/anhul/devnotatnyk/wiki/Shell)
 
