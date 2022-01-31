@@ -1,5 +1,5 @@
 * [psql commands](https://github.com/anhul/devnotatnyk/wiki/psql-commands)
 * [Create/Remove database](https://github.com/anhul/devnotatnyk/wiki/Create-and-remove-database)
 * [Create/Remove/Modify table](https://github.com/anhul/devnotatnyk/wiki/Create-remove-and-modify-table)
-* [Insert/Update/Remove data]https://github.com/anhul/devnotatnyk/wiki/Insert-update-and-remove-data)
+* [Insert/Update/Remove data](https://github.com/anhul/devnotatnyk/wiki/Insert-update-and-remove-data)
 * [Select data](https://github.com/anhul/devnotatnyk/wiki/Select-data)
