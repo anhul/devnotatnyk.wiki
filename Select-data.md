@@ -12,7 +12,7 @@ SELECT id, first_name, country_of_birth FROM person ORDER BY country_of_birth, f
 SELECT id, first_name, country_of_birth FROM person ORDER BY country_of_birth, first_name DESC;
 
 -- Select and remove duplicated values
- SELECT DISTINCT country_of_birth FROM person ORDER BY country_of_birth ASC;
+SELECT DISTINCT country_of_birth FROM person ORDER BY country_of_birth ASC;
 
 -- Select a limited number of records
 -- Select first 5 records
