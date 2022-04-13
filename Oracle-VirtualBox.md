@@ -26,3 +26,10 @@ If kernel-headers do not match, install those matching your kernel version
 ```
 sudo yum install "kernel-devel-uname-r == $(uname -r)"
 ```
+### Fix problem with `sudo` for the installed user
+Add <user> to the `wheel` group
+```
+su -
+usermod -aG wheel user
+exit
+```
