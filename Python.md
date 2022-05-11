@@ -19,7 +19,7 @@
 - [Logging in Python](https://github.com/anhul/devnotatnyk/wiki/Logging-in-python)
 - [module pandas](https://github.com/anhul/devnotatnyk/wiki/module-pandas)
 - [Python memory management](https://github.com/anhul/devnotatnyk/wiki/Python-memory-management)
-- [Run Python code in command line]()
+- [Run Python code in command line](https://github.com/anhul/devnotatnyk/wiki/Run-Python-code-in-command-line)
 
 
 
